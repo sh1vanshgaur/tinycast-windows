@@ -1,0 +1,152 @@
+Cloud Sync|Cloud-Synchronisierung|Sincronización en la nube|Synchronisation cloud|クラウド同期|클라우드 동기화|Sincronização na nuvem|Облачная синхронизация|云同步
+Automatic updates|Automatische Updates|Actualizaciones automáticas|Mises à jour automatiques|自動更新|자동 업데이트|Atualizações automáticas|Автообновление|自动更新
+Windows update feed|Windows-Updatequelle|Fuente de actualizaciones de Windows|Source des mises à jour Windows|Windows 更新元|Windows 업데이트 피드|Fonte de atualizações do Windows|Источник обновлений Windows|Windows 更新源
+Search clipboard history…|Zwischenablage durchsuchen…|Buscar en el portapapeles…|Rechercher dans le presse-papiers…|クリップボード履歴を検索…|클립보드 기록 검색…|Pesquisar no histórico da área de transferência…|Поиск в истории буфера обмена…|搜索剪贴板历史记录…
+Enable extensions|Erweiterungen aktivieren|Activar extensiones|Activer les extensions|拡張機能を有効にする|확장 프로그램 활성화|Ativar extensões|Включить расширения|启用扩展
+Open Extensions Folder|Erweiterungsordner öffnen|Abrir carpeta de extensiones|Ouvrir le dossier des extensions|拡張機能フォルダを開く|확장 폴더 열기|Abrir pasta de extensões|Открыть папку расширений|打开扩展文件夹
+Reload Extensions|Erweiterungen neu laden|Recargar extensiones|Recharger les extensions|拡張機能を再読み込み|확장 다시 로드|Recarregar extensões|Обновить расширения|重新加载扩展
+Calendar subscription|Kalenderabonnement|Suscripción al calendario|Abonnement au calendrier|カレンダー購読|캘린더 구독|Assinatura de calendário|Подписка на календарь|日历订阅
+Calendar file (.ics)|Kalenderdatei (.ics)|Archivo de calendario (.ics)|Fichier de calendrier (.ics)|カレンダーファイル (.ics)|캘린더 파일 (.ics)|Arquivo de calendário (.ics)|Файл календаря (.ics)|日历文件 (.ics)
+Read classic Outlook calendar|Klassischen Outlook-Kalender lesen|Leer calendario de Outlook clásico|Lire le calendrier Outlook classique|従来版 Outlook の予定を読み取る|클래식 Outlook 일정 읽기|Ler calendário do Outlook clássico|Читать календарь классического Outlook|读取经典 Outlook 日历
+Search MCP servers…|MCP-Server suchen…|Buscar servidores MCP…|Rechercher des serveurs MCP…|MCP サーバーを検索…|MCP 서버 검색…|Pesquisar servidores MCP…|Поиск серверов MCP…|搜索 MCP 服务器…
+Use MCP tools in Quick AI|MCP-Tools in Quick AI verwenden|Usar herramientas MCP en Quick AI|Utiliser les outils MCP dans Quick AI|Quick AI で MCP ツールを使用|Quick AI에서 MCP 도구 사용|Usar ferramentas MCP no Quick AI|Инструменты MCP в Quick AI|在 Quick AI 中使用 MCP 工具
+Search calculator history…|Rechenverlauf durchsuchen…|Buscar en el historial de cálculos…|Rechercher dans les calculs…|計算履歴を検索…|계산 기록 검색…|Pesquisar histórico de cálculos…|Поиск в истории вычислений…|搜索计算历史…
+Find a widget…|Widget suchen…|Buscar widget…|Rechercher un widget…|ウィジェットを検索…|위젯 검색…|Pesquisar widget…|Найти виджет…|查找小组件…
+Confirm action|Aktion bestätigen|Confirmar acción|Confirmer l’action|操作を確認|작업 확인|Confirmar ação|Подтвердить действие|确认操作
+Type a value…|Wert eingeben…|Escribe un valor…|Saisir une valeur…|値を入力…|값 입력…|Digite um valor…|Введите значение…|输入值…
+System default|Systemstandard|Predeterminado del sistema|Langue du système|システムの既定値|시스템 기본값|Padrão do sistema|Системный язык|系统默认
+Run Command|Befehl ausführen|Ejecutar comando|Exécuter la commande|コマンドを実行|명령 실행|Executar comando|Выполнить команду|运行命令
+Auto-join meetings|Automatisch an Besprechungen teilnehmen|Unirse a reuniones automáticamente|Rejoindre automatiquement les réunions|会議に自動参加|회의에 자동 참가|Entrar automaticamente em reuniões|Автоматически входить во встречи|自动加入会议
+Join before start|Vor Beginn beitreten|Unirse antes del inicio|Rejoindre avant le début|開始前に参加|시작 전에 참가|Entrar antes do início|Войти до начала|提前加入
+OneDrive or synced folder|OneDrive oder synchronisierter Ordner|OneDrive o carpeta sincronizada|OneDrive ou dossier synchronisé|OneDrive または同期フォルダ|OneDrive 또는 동기화 폴더|OneDrive ou pasta sincronizada|OneDrive или папка синхронизации|OneDrive 或同步文件夹
+ item| Eintrag| elemento| élément| 件|개| item| элемент| 项
+ items| Einträge| elementos| éléments| 件|개| itens| элементов| 项
+% used|% belegt|% usado|% utilisé|% 使用中|% 사용 중|% usado|% занято|% 已用
+Battery|Akku|Batería|Batterie|バッテリー|배터리|Bateria|Батарея|电池
+Create Quick Action|Schnellaktion erstellen|Crear acción rápida|Créer une action rapide|クイックアクションを作成|빠른 동작 만들기|Criar ação rápida|Создать быстрое действие|创建快捷操作
+Custom Command|Eigener Befehl|Comando personalizado|Commande personnalisée|カスタムコマンド|사용자 명령|Comando personalizado|Пользовательская команда|自定义命令
+Add HTTP Server|HTTP-Server hinzufügen|Añadir servidor HTTP|Ajouter un serveur HTTP|HTTP サーバーを追加|HTTP 서버 추가|Adicionar servidor HTTP|Добавить HTTP-сервер|添加 HTTP 服务器
+Add Local Server|Lokalen Server hinzufügen|Añadir servidor local|Ajouter un serveur local|ローカルサーバーを追加|로컬 서버 추가|Adicionar servidor local|Добавить локальный сервер|添加本地服务器
+No matching actions|Keine passenden Aktionen|Sin acciones coincidentes|Aucune action correspondante|一致するアクションはありません|일치하는 동작 없음|Nenhuma ação encontrada|Нет подходящих действий|没有匹配的操作
+Find hidden items…|Ausgeblendete Einträge suchen…|Buscar elementos ocultos…|Rechercher les éléments masqués…|非表示項目を検索…|숨겨진 항목 검색…|Pesquisar itens ocultos…|Поиск скрытых элементов…|查找隐藏项目…
+Search deleted notes…|Gelöschte Notizen durchsuchen…|Buscar notas eliminadas…|Rechercher les notes supprimées…|削除したメモを検索…|삭제된 메모 검색…|Pesquisar notas excluídas…|Поиск удалённых заметок…|搜索已删除的笔记…
+Look up a word…|Wort nachschlagen…|Buscar una palabra…|Rechercher un mot…|単語を調べる…|단어 검색…|Procurar uma palavra…|Найти слово…|查询词语…
+Search Settings|Einstellungen durchsuchen|Buscar ajustes|Rechercher des réglages|設定を検索|설정 검색|Pesquisar configurações|Поиск настроек|搜索设置
+Open Application|App öffnen|Abrir aplicación|Ouvrir l’application|アプリを開く|앱 열기|Abrir aplicativo|Открыть приложение|打开应用
+Open Widget|Widget öffnen|Abrir widget|Ouvrir le widget|ウィジェットを開く|위젯 열기|Abrir widget|Открыть виджет|打开小组件
+Ask Quick AI…|Quick AI fragen…|Pregunta a Quick AI…|Demandez à Quick AI…|Quick AI に質問…|Quick AI에 질문…|Pergunte ao Quick AI…|Спросить Quick AI…|询问 Quick AI…
+Join Meeting|Beitreten|Unirse|Rejoindre|会議に参加|회의 참가|Entrar|Присоединиться|加入会议
+Meeting Details|Besprechungsdetails|Detalles de la reunión|Détails de la réunion|会議の詳細|회의 세부 정보|Detalhes da reunião|Сведения о встрече|会议详情
+Assigned shortcuts|Zugewiesene Tastenkürzel|Atajos asignados|Raccourcis attribués|割り当て済みショートカット|할당된 단축키|Atalhos atribuídos|Назначенные сочетания клавиш|已分配的快捷键
+Window management|Fensterverwaltung|Gestión de ventanas|Gestion des fenêtres|ウィンドウ管理|창 관리|Gerenciamento de janelas|Управление окнами|窗口管理
+Launch at sign-in|Bei Anmeldung starten|Iniciar al iniciar sesión|Ouvrir à la connexion|サインイン時に起動|로그인 시 시작|Abrir ao entrar|Запуск при входе|登录时启动
+Windows Settings|Windows-Einstellungen|Configuración de Windows|Paramètres Windows|Windows 設定|Windows 설정|Configurações do Windows|Параметры Windows|Windows 设置
+Check for Updates|Nach Updates suchen|Buscar actualizaciones|Rechercher des mises à jour|アップデートを確認|업데이트 확인|Verificar atualizações|Проверить обновления|检查更新
+Choose a shortcut|Tastenkürzel auswählen|Elige un atajo|Choisissez un raccourci|ショートカットを選択|단축키 선택|Escolha um atalho|Выберите сочетание клавиш|选择快捷键
+You’re ready|Alles bereit|Todo listo|Tout est prêt|準備ができました|준비 완료|Tudo pronto|Всё готово|一切就绪
+Set shortcut|Festlegen|Asignar atajo|Définir un raccourci|キーを設定|단축키 설정|Definir atalho|Назначить|设置快捷键
+Try “12 km to mi”|Probiere „12 km to mi“|Prueba «12 km to mi»|Essayez « 12 km to mi »|「12 km to mi」をお試しください|“12 km to mi” 입력|Tente “12 km to mi”|Введите «12 km to mi»|试试“12 km to mi”
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.|Finde Apps, führe Befehle aus und löse Rechenaufgaben direkt im Suchfeld.|Busca aplicaciones, ejecuta comandos y haz cálculos directamente en la barra de búsqueda.|Recherchez des applications, lancez des commandes et faites vos calculs dans la barre de recherche.|検索バーからアプリの検索、コマンドの実行、計算ができます。|검색창에서 앱을 찾고 명령을 실행하고 계산할 수 있습니다.|Encontre aplicativos, execute comandos e faça cálculos diretamente na barra de pesquisa.|Ищите приложения, запускайте команды и выполняйте расчёты прямо в строке поиска.|在搜索栏中查找应用、运行命令和快速计算。
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.|Mit diesem Kürzel öffnest und schließt du Tinycast überall. Du kannst es später in den Einstellungen ändern.|Usa este atajo para abrir y cerrar Tinycast desde cualquier lugar. Puedes cambiarlo en Ajustes.|Ce raccourci ouvre ou ferme Tinycast depuis toute application. Vous pourrez le modifier dans les réglages.|このショートカットでいつでも Tinycast を開閉できます。後から設定で変更できます。|어디서든 이 단축키로 Tinycast를 열고 닫을 수 있습니다. 나중에 설정에서 변경할 수 있습니다.|Use este atalho para abrir ou fechar o Tinycast em qualquer lugar. Você pode alterá-lo nas configurações.|Эти клавиши открывают и закрывают Tinycast в любом приложении. Позже их можно изменить в настройках.|在任何位置按此快捷键打开或关闭 Tinycast。之后可以在设置中更改。
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.|Kopierte Texte, Dateien und Bilder lokal speichern. Der Verlauf kann sensible Daten enthalten und wird auf diesem PC unverschlüsselt gespeichert.|Guarda el historial de texto, archivos e imágenes copiados. Puede contener datos confidenciales y se guarda sin cifrar en este PC.|Conservez les textes, fichiers et images copiés. L’historique peut contenir des informations sensibles et reste sur ce PC sans chiffrement.|コピーしたテキスト、ファイル、画像の履歴を保存します。機密情報が含まれる場合があります。履歴はこの PC に暗号化せず保存されます。|복사한 텍스트, 파일, 이미지의 기록을 저장합니다. 민감한 정보가 포함될 수 있으며 이 PC에 암호화 없이 저장됩니다.|Guarde o histórico de textos, arquivos e imagens copiados. Ele pode conter dados confidenciais e fica neste PC sem criptografia.|Сохраняйте историю скопированного текста, файлов и изображений. Она может содержать личные данные и хранится на этом ПК без шифрования.|在本机保存复制的文本、文件和图像历史。记录可能包含敏感信息，并且会以未加密的形式存储在此电脑上。
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.|Ctrl+K zeigt Aktionen an, Ctrl+, öffnet die Einstellungen. Über das Symbol im Infobereich öffnest du Tinycast jederzeit.|Pulsa Ctrl+K para ver acciones o Ctrl+, para abrir Ajustes. Usa el icono de la bandeja para volver a Tinycast.|Ctrl+K affiche les actions et Ctrl+, ouvre les réglages. L’icône de notification vous permet de rouvrir Tinycast à tout moment.|Ctrl+K で結果の操作、Ctrl+, で設定を開きます。トレイアイコンからいつでも Tinycast を開けます。|Ctrl+K로 결과의 동작을 보고 Ctrl+,로 설정을 엽니다. 트레이 아이콘으로 언제든지 Tinycast를 다시 열 수 있습니다.|Ctrl+K mostra as ações do resultado e Ctrl+, abre as configurações. Use o ícone na bandeja para voltar ao Tinycast.|Нажмите Ctrl+K для действий с результатом или Ctrl+, для настроек. Открыть Tinycast можно и через значок в области уведомлений.|按 Ctrl+K 查看结果操作，按 Ctrl+, 打开设置。随时点击托盘图标即可重新打开 Tinycast。
+Tool call rounds|Werkzeugrunden|Rondas de herramientas|Tours d’appels d’outils|ツール呼び出し回数|도구 호출 횟수|Rodadas de ferramentas|Раунды вызова инструментов|工具调用轮次
+Assistant|Assistent|Asistente|Assistant|アシスタント|어시스턴트|Assistente|Ассистент|助手
+Ask a question to start a conversation.|Stelle eine Frage, um ein Gespräch zu beginnen.|Haz una pregunta para iniciar una conversación.|Posez une question pour démarrer une conversation.|質問を入力して会話を始めましょう。|질문을 입력해 대화를 시작하세요.|Faça uma pergunta para iniciar uma conversa.|Задайте вопрос, чтобы начать беседу.|输入问题即可开始对话。
+Confirm|Bestätigen|Confirmar|Confirmer|確認|확인|Confirmar|Подтвердить|确认
+Change|Ändern|Cambiar|Modifier|変更|변경|Alterar|Изменить|更改
+Copy Result|Ergebnis kopieren|Copiar resultado|Copier le résultat|結果をコピー|결과 복사|Copiar resultado|Копировать результат|复制结果
+Open Note|Notiz öffnen|Abrir nota|Ouvrir la note|メモを開く|메모 열기|Abrir nota|Открыть заметку|打开笔记
+Restore Note|Notiz wiederherstellen|Restaurar nota|Restaurer la note|メモを復元|메모 복원|Restaurar nota|Восстановить заметку|恢复笔记
+Open Setting|Einstellung öffnen|Abrir ajuste|Ouvrir le réglage|設定を開く|설정 열기|Abrir configuração|Открыть настройку|打开设置
+Paste Emoji|Emoji einfügen|Pegar emoji|Coller l’emoji|絵文字をペースト|이모지 붙여넣기|Colar emoji|Вставить эмодзи|粘贴表情
+Apply Layout|Layout anwenden|Aplicar diseño|Appliquer la disposition|配置を適用|레이아웃 적용|Aplicar layout|Применить макет|应用布局
+Run Action|Aktion ausführen|Ejecutar acción|Exécuter l’action|アクションを実行|동작 실행|Executar ação|Выполнить действие|执行操作
+Switch Window|Fenster wechseln|Cambiar de ventana|Changer de fenêtre|ウインドウを切り替える|창 전환|Alternar janela|Переключить окно|切换窗口
+No items yet|Noch keine Einträge|Aún no hay elementos|Aucun élément pour le moment|項目はまだありません|아직 항목이 없습니다|Nenhum item ainda|Здесь пока пусто|暂无项目
+Press Ctrl+N to create one|Mit Ctrl+N einen Eintrag erstellen|Pulsa Ctrl+N para crear uno|Appuyez sur Ctrl+N pour créer un élément|Ctrl+N で新規作成|Ctrl+N을 눌러 새로 만들기|Pressione Ctrl+N para criar um item|Нажмите Ctrl+N, чтобы создать запись|按 Ctrl+N 新建
+Enter an English word|Englisches Wort eingeben|Escribe una palabra en inglés|Saisissez un mot anglais|英単語を入力|영어 단어 입력|Digite uma palavra em inglês|Введите слово на английском|请输入英文单词
+Looking up…|Wird nachgeschlagen…|Consultando…|Recherche en cours…|検索中…|찾는 중…|Consultando…|Поиск в словаре…|正在查询…
+Searching…|Suche läuft…|Buscando…|Recherche…|検索中…|검색 중…|Pesquisando…|Поиск…|正在搜索…
+Type a file name|Dateinamen eingeben|Escribe un nombre de archivo|Saisissez un nom de fichier|ファイル名を入力|파일 이름 입력|Digite um nome de arquivo|Введите имя файла|输入文件名
+No standard menu in this window|Kein Standardmenü in diesem Fenster|Esta ventana no tiene un menú estándar|Aucun menu standard dans cette fenêtre|このウインドウには標準メニューがありません|이 창에 표준 메뉴가 없습니다|Esta janela não tem um menu padrão|В этом окне нет стандартного меню|此窗口没有标准菜单
+Backspace to clear|Mit Rücktaste löschen|Retroceso para borrar|Retour arrière pour effacer|Backspace で消去|Backspace로 지우기|Backspace para limpar|Backspace для сброса|按退格键清除
+Clipboard history paused for this session|Zwischenablageverlauf für diese Sitzung pausiert|Historial del portapapeles en pausa durante esta sesión|Historique du presse-papiers suspendu pour cette session|このセッションではクリップボード履歴を一時停止中です|이번 세션에서 클립보드 기록이 일시 중지되었습니다|Histórico da área de transferência pausado nesta sessão|История буфера обмена приостановлена до конца сеанса|本次会话已暂停剪贴板历史记录
+Hibernate|Ruhezustand|Hibernar|Mettre en veille prolongée|休止状態|최대 절전 모드|Hibernar|Гибернация|休眠
+Sign Out|Abmelden|Cerrar sesión|Fermer la session|サインアウト|로그아웃|Sair|Выйти из системы|注销
+Shut down this PC?|Diesen PC herunterfahren?|¿Apagar este equipo?|Éteindre ce PC ?|この PC をシャットダウンしますか？|이 PC를 종료할까요?|Desligar este computador?|Выключить компьютер?|关闭此电脑吗？
+Restart this PC?|Diesen PC neu starten?|¿Reiniciar este equipo?|Redémarrer ce PC ?|この PC を再起動しますか？|이 PC를 다시 시작할까요?|Reiniciar este computador?|Перезагрузить компьютер?|重启此电脑吗？
+Sign out of Windows?|Von Windows abmelden?|¿Cerrar la sesión de Windows?|Se déconnecter de Windows ?|Windows からサインアウトしますか？|Windows에서 로그아웃할까요?|Sair do Windows?|Выйти из Windows?|注销 Windows 吗？
+Save your work first. Press Ctrl+Enter to confirm.|Speichern Sie Ihre Arbeit. Mit Ctrl+Enter bestätigen.|Guarda tu trabajo. Pulsa Ctrl+Enter para confirmar.|Enregistrez votre travail. Appuyez sur Ctrl+Enter pour confirmer.|作業を保存し、Ctrl+Enter で確定します。|작업을 저장하고 Ctrl+Enter로 확인하세요.|Salve seu trabalho. Pressione Ctrl+Enter para confirmar.|Сохраните работу. Нажмите Ctrl+Enter для подтверждения.|请先保存工作，然后按 Ctrl+Enter 确认。
+Volume from 0 to 100|Lautstärke von 0 bis 100|Volumen de 0 a 100|Volume de 0 à 100|音量を 0～100 で指定|음량 0~100|Volume de 0 a 100|Громкость от 0 до 100|音量范围为 0 到 100
+Enter a number from 0 to 100|Zahl von 0 bis 100 eingeben|Escribe un número del 0 al 100|Saisissez un nombre entre 0 et 100|0～100 の数値を入力してください|0~100 사이 숫자를 입력하세요|Digite um número de 0 a 100|Введите число от 0 до 100|请输入 0 到 100 的数字
+Sleep|Energie sparen|Suspender|Mettre en veille|スリープ|절전 모드|Suspender|Спящий режим|睡眠
+Sleep Displays|Bildschirme ausschalten|Apagar pantallas|Éteindre les écrans|ディスプレイをオフにする|디스플레이 끄기|Desligar telas|Выключить экраны|关闭显示器
+Windows denied this power action.|Windows hat diese Energieaktion verweigert.|Windows denegó esta acción de energía.|Windows a refusé cette action.|電源操作が Windows により拒否されました。|Windows에서 전원 작업을 거부했습니다.|O Windows recusou esta ação de energia.|Windows запретила это действие.|Windows 拒绝了此电源操作。
+Sleep is unavailable on this PC.|Energiesparmodus nicht verfügbar.|Este equipo no admite la suspensión.|Veille indisponible sur ce PC.|この PC ではスリープを利用できません。|이 PC에서는 절전 모드를 사용할 수 없습니다.|Suspensão indisponível neste computador.|Спящий режим недоступен.|此电脑不支持睡眠。
+Hibernate is unavailable. Check Windows power settings.|Ruhezustand nicht verfügbar. Energieeinstellungen prüfen.|Hibernación no disponible. Revisa las opciones de energía.|Veille prolongée indisponible. Vérifiez les options d’alimentation.|休止状態を利用できません。電源設定を確認してください。|최대 절전 모드를 사용할 수 없습니다. 전원 설정을 확인하세요.|Hibernação indisponível. Verifique as configurações de energia.|Гибернация недоступна. Проверьте параметры питания.|休眠不可用。请检查 Windows 电源设置。
+Show in File Explorer|Im Explorer anzeigen|Mostrar en el Explorador de archivos|Afficher dans l’Explorateur de fichiers|エクスプローラーで表示|파일 탐색기에서 보기|Mostrar no Explorador de Arquivos|Показать в проводнике|在文件资源管理器中显示
+Files & Folders|Dateien und Ordner|Archivos y carpetas|Fichiers et dossiers|ファイルとフォルダ|파일 및 폴더|Arquivos e pastas|Файлы и папки|文件和文件夹
+Argument|Suchbegriff|Consulta|Requête|検索語|검색어|Consulta|Запрос|搜索词
+Set Alias|Alias festlegen|Establecer alias|Définir un alias|エイリアスを設定|별칭 설정|Definir apelido|Задать псевдоним|设置别名
+Search the Web|Im Web suchen|Buscar en Internet|Rechercher sur le Web|Web を検索|웹 검색|Pesquisar na web|Поиск в интернете|搜索网页
+Accent color|Akzentfarbe|Color de acento|Couleur d’accentuation|アクセント カラー|강조 색|Cor de destaque|Цвет акцента|强调色
+Blue|Blau|Azul|Bleu|ブルー|파랑|Azul|Синий|蓝色
+Violet|Violett|Violeta|Violet|バイオレット|보라|Violeta|Фиолетовый|紫色
+Mint|Mintgrün|Menta|Menthe|ミント|민트|Menta|Мятный|薄荷绿
+Amber|Bernstein|Ámbar|Ambre|アンバー|호박색|Âmbar|Янтарный|琥珀色
+Rose|Rosa|Rosa|Rose|ローズ|장미색|Rosa|Розовый|玫瑰色
+Background transparency|Hintergrundtransparenz|Transparencia del fondo|Transparence du fond|背景の透明度|배경 투명도|Transparência do fundo|Прозрачность фона|背景透明度
+Opening animation|Öffnungsanimation|Animación de apertura|Animation d’ouverture|表示アニメーション|열기 애니메이션|Animação de abertura|Анимация открытия|打开动画
+Remember recent searches|Letzte Suchen merken|Recordar búsquedas recientes|Mémoriser les recherches récentes|最近の検索を記憶|최근 검색 저장|Lembrar pesquisas recentes|Запоминать недавние запросы|记住最近的搜索
+Previous Search|Vorherige Suche|Búsqueda anterior|Recherche précédente|前の検索|이전 검색|Pesquisa anterior|Предыдущий запрос|上一次搜索
+Clear Recent Searches|Letzte Suchen löschen|Borrar búsquedas recientes|Effacer les recherches récentes|最近の検索を消去|최근 검색 지우기|Limpar pesquisas recentes|Очистить историю поиска|清除最近的搜索
+Switch to Application|Zur App wechseln|Cambiar a la aplicación|Basculer vers l’application|アプリに切り替え|앱으로 전환|Alternar para o aplicativo|Перейти в приложение|切换到应用
+New Window|Neues Fenster|Nueva ventana|Nouvelle fenêtre|新規ウィンドウ|새 창|Nova janela|Новое окно|新建窗口
+Run as Administrator|Als Administrator ausführen|Ejecutar como administrador|Exécuter en tant qu’administrateur|管理者として実行|관리자 권한으로 실행|Executar como administrador|Запуск от имени администратора|以管理员身份运行
+Close all matching windows? Save your work first.|Alle zugehörigen Fenster schließen? Speichere zuerst deine Arbeit.|¿Cerrar todas las ventanas de la aplicación? Guarda tu trabajo primero.|Fermer toutes les fenêtres de l’application ? Enregistrez d’abord votre travail.|該当するウィンドウをすべて閉じますか？先に作業を保存してください。|해당 창을 모두 닫을까요? 먼저 작업을 저장하세요.|Fechar todas as janelas do aplicativo? Salve o trabalho primeiro.|Закрыть все окна приложения? Сначала сохраните работу.|关闭所有匹配窗口吗？请先保存工作。
+Waiting for the application to close|Warten auf das Schließen der App|Esperando a que se cierre la aplicación|En attente de la fermeture de l’application|アプリの終了を待っています|앱 종료 대기 중|Aguardando o encerramento do aplicativo|Ожидание закрытия приложения|正在等待应用关闭
+Window closed|Fenster geschlossen|Ventana cerrada|Fenêtre fermée|ウィンドウが閉じられました|창이 닫혔습니다|Janela fechada|Окно закрыто|窗口已关闭
+Could not open application|App konnte nicht geöffnet werden|No se pudo abrir la aplicación|Impossible d’ouvrir l’application|アプリを開けませんでした|앱을 열 수 없습니다|Não foi possível abrir o aplicativo|Не удалось открыть приложение|无法打开应用
+Could not close application|App konnte nicht geschlossen werden|No se pudo cerrar la aplicación|Impossible de fermer l’application|アプリを終了できませんでした|앱을 닫을 수 없습니다|Não foi possível fechar o aplicativo|Не удалось закрыть приложение|无法关闭应用
+Restart cancelled|Neustart abgebrochen|Reinicio cancelado|Redémarrage annulé|再起動をキャンセルしました|다시 시작 취소됨|Reinicialização cancelada|Перезапуск отменён|已取消重启
+Loading preview…|Vorschau wird geladen…|Cargando vista previa…|Chargement de l’aperçu…|プレビューを読み込み中…|미리 보기 로드 중…|Carregando visualização…|Загрузка предпросмотра…|正在加载预览…
+Close Preview|Vorschau schließen|Cerrar vista previa|Fermer l’aperçu|プレビューを閉じる|미리 보기 닫기|Fechar visualização|Закрыть предпросмотр|关闭预览
+Preview unavailable|Vorschau nicht verfügbar|Vista previa no disponible|Aperçu indisponible|プレビューできません|미리 보기 불가|Visualização indisponível|Предпросмотр недоступен|无法预览
+Paste as Uppercase|In Großbuchstaben einfügen|Pegar en mayúsculas|Coller en majuscules|大文字で貼り付け|대문자로 붙여넣기|Colar em maiúsculas|Вставить заглавными буквами|以大写粘贴
+Paste as Lowercase|In Kleinbuchstaben einfügen|Pegar en minúsculas|Coller en minuscules|小文字で貼り付け|소문자로 붙여넣기|Colar em minúsculas|Вставить строчными буквами|以小写粘贴
+Paste as Title Case|Mit großen Anfangsbuchstaben einfügen|Pegar con iniciales mayúsculas|Coller avec les initiales en majuscules|単語の先頭を大文字で貼り付け|첫 글자를 대문자로 붙여넣기|Colar com iniciais maiúsculas|Вставить с прописных букв|以首字母大写粘贴
+Clean Up Whitespace and Paste|Leerraum bereinigen und einfügen|Limpiar espacios y pegar|Nettoyer les espaces et coller|空白を整理して貼り付け|공백 정리 후 붙여넣기|Limpar espaços e colar|Убрать лишние пробелы и вставить|清理空白并粘贴
+Extract Links and Paste|Links extrahieren und einfügen|Extraer enlaces y pegar|Extraire les liens et coller|リンクを抽出して貼り付け|링크 추출 후 붙여넣기|Extrair links e colar|Извлечь ссылки и вставить|提取链接并粘贴
+Save as Snippet|Als Textbaustein speichern|Guardar como fragmento|Enregistrer comme extrait|スニペットとして保存|스니펫으로 저장|Salvar como trecho|Сохранить как фрагмент|保存为片段
+No links found|Keine Links gefunden|No se encontraron enlaces|Aucun lien trouvé|リンクが見つかりません|링크를 찾을 수 없음|Nenhum link encontrado|Ссылки не найдены|未找到链接
+No text to paste|Kein Text zum Einfügen|No hay texto que pegar|Aucun texte à coller|貼り付けるテキストがありません|붙여넣을 텍스트 없음|Nenhum texto para colar|Нет текста для вставки|没有可粘贴的文本
+Timers|Timer|Temporizadores|Minuteurs|タイマー|타이머|Temporizadores|Таймеры|计时器
+Timer|Timer|Temporizador|Minuteur|タイマー|타이머|Temporizador|Таймер|计时器
+Search timers…|Timer suchen…|Buscar temporizadores…|Rechercher des minuteurs…|タイマーを検索…|타이머 검색…|Pesquisar temporizadores…|Поиск таймеров…|搜索计时器…
+Start Timer|Timer starten|Iniciar temporizador|Démarrer le minuteur|タイマーを開始|타이머 시작|Iniciar temporizador|Запустить таймер|启动计时器
+Timer started|Timer gestartet|Temporizador iniciado|Minuteur démarré|タイマーを開始しました|타이머 시작됨|Temporizador iniciado|Таймер запущен|计时器已启动
+Ends at|Endet um|Finaliza a las|Fin à|終了時刻|종료 시간|Termina às|Окончание в|结束时间
+Cancel Timer|Timer abbrechen|Cancelar temporizador|Annuler le minuteur|タイマーをキャンセル|타이머 취소|Cancelar temporizador|Отменить таймер|取消计时器
+Cancel timer?|Timer abbrechen?|¿Cancelar temporizador?|Annuler le minuteur ?|タイマーをキャンセルしますか？|타이머를 취소할까요?|Cancelar temporizador?|Отменить таймер?|取消计时器吗？
+Time’s up|Zeit abgelaufen|Se acabó el tiempo|Temps écoulé|時間になりました|시간이 다 됐습니다|Tempo esgotado|Время вышло|时间到
+Too many active timers|Zu viele aktive Timer|Demasiados temporizadores activos|Trop de minuteurs actifs|タイマーが多すぎます|활성 타이머가 너무 많습니다|Muitos temporizadores ativos|Слишком много активных таймеров|运行中的计时器过多
+Could not save timer|Timer konnte nicht gespeichert werden|No se pudo guardar el temporizador|Impossible d’enregistrer le minuteur|タイマーを保存できませんでした|타이머를 저장할 수 없습니다|Não foi possível salvar o temporizador|Не удалось сохранить таймер|无法保存计时器
+Try “timer 15m” in the launcher|Gib „timer 15m“ im Launcher ein|Escribe «timer 15m» en el lanzador|Saisissez « timer 15m » dans le lanceur|ランチャーで「timer 15m」を入力|런처에서 “timer 15m” 입력|Digite “timer 15m” no inicializador|Введите «timer 15m» в строке запуска|在启动器中输入“timer 15m”
+Clipboard is busy|Zwischenablage ist belegt|El portapapeles está ocupado|Le presse-papiers est occupé|クリップボードは使用中です|클립보드 사용 중|Área de transferência ocupada|Буфер обмена занят|剪贴板正忙
+Updated {age}|Aktualisiert {age}|Actualizado {age}|Mis à jour {age}|{age}更新|{age} 업데이트됨|Atualizado {age}|Обновлено {age}|{age}更新
+less than a minute ago|vor weniger als einer Minute|hace menos de un minuto|il y a moins d’une minute|たった今|방금|há menos de um minuto|менее минуты назад|不到一分钟前
+Cached|Gespeichert|En caché|En cache|キャッシュ|캐시됨|Em cache|Из кэша|已缓存
+Force Quit Applications|Beenden von Apps erzwingen|Forzar el cierre de aplicaciones|Forcer la fermeture d’applications|アプリを強制終了|앱 강제 종료|Forçar encerramento de aplicativos|Завершить приложения принудительно|强制退出应用
+Force Quit|Beenden erzwingen|Forzar cierre|Forcer à quitter|強制終了|강제 종료|Forçar encerramento|Завершить принудительно|强制退出
+Running Applications|Laufende Apps|Aplicaciones en ejecución|Applications en cours|実行中のアプリ|실행 중인 앱|Aplicativos em execução|Запущенные приложения|正在运行的应用
+Not Responding|Keine Rückmeldung|No responde|Ne répond pas|応答なし|응답 없음|Sem resposta|Не отвечает|未响应
+Search running applications…|Laufende Apps durchsuchen…|Buscar aplicaciones en ejecución…|Rechercher une application en cours…|実行中のアプリを検索…|실행 중인 앱 검색…|Buscar aplicativos em execução…|Поиск запущенных приложений…|搜索正在运行的应用…
+Refresh List|Liste aktualisieren|Actualizar lista|Actualiser la liste|リストを更新|목록 새로 고침|Atualizar lista|Обновить список|刷新列表
+No applications to quit|Keine Apps zum Beenden|No hay aplicaciones que cerrar|Aucune application à quitter|終了できるアプリがありません|종료할 앱 없음|Nenhum aplicativo para encerrar|Нет приложений для завершения|没有可退出的应用
+All windows of this process will close. Unsaved work will be lost.|Alle Fenster dieses Prozesses werden geschlossen. Ungespeicherte Änderungen gehen verloren.|Se cerrarán todas las ventanas de este proceso. Se perderán los cambios sin guardar.|Toutes les fenêtres de ce processus vont se fermer. Les modifications non enregistrées seront perdues.|このプロセスのすべてのウインドウが閉じます。未保存の変更は失われます。|이 프로세스의 모든 창이 닫히고 저장하지 않은 작업이 사라집니다.|Todas as janelas deste processo serão fechadas. Alterações não salvas serão perdidas.|Все окна этого процесса закроются. Несохранённые изменения будут потеряны.|此进程的所有窗口都将关闭。未保存的更改将丢失。
+Application changed or Windows denied access.|Die App hat sich geändert oder Windows hat den Zugriff verweigert.|La aplicación cambió o Windows denegó el acceso.|L’application a changé ou Windows a refusé l’accès.|アプリが変更されたか、Windows がアクセスを拒否しました。|앱이 변경되었거나 Windows에서 액세스를 거부했습니다.|O aplicativo mudou ou o Windows negou o acesso.|Приложение изменилось или Windows отказала в доступе.|应用已更改或 Windows 拒绝了访问。
+Select Application|App auswählen|Seleccionar aplicación|Choisir une application|アプリを選択|앱 선택|Selecionar aplicativo|Выбрать приложение|选择应用
+Unsaved work will be lost.|Ungespeicherte Änderungen gehen verloren.|Se perderán los cambios sin guardar.|Les modifications non enregistrées seront perdues.|未保存の変更は失われます。|저장하지 않은 작업이 사라집니다.|Alterações não salvas serão perdidas.|Несохранённые изменения будут потеряны.|未保存的更改将丢失。
+Background process|Hintergrundprozess|Proceso en segundo plano|Processus en arrière-plan|バックグラウンドプロセス|백그라운드 프로세스|Processo em segundo plano|Фоновый процесс|后台进程
+Background Processes|Hintergrundprozesse|Procesos en segundo plano|Processus en arrière-plan|バックグラウンドプロセス|백그라운드 프로세스|Processos em segundo plano|Фоновые процессы|后台进程

@@ -1,0 +1,513 @@
+ item	개
+ items	개
+% used	% 사용 중
+AI Chat History	AI 채팅 기록
+AI Chat Sessions	AI 채팅 세션
+API key	API 키
+About Tinycast	Tinycast 정보
+Accent color	강조 색
+Accessibility	손쉬운 사용
+Actions	동작
+Activity	활동
+Add	추가
+Add HTTP Server	HTTP 서버 추가
+Add Local Server	로컬 서버 추가
+Agenda	일정
+All Types	모든 유형
+All windows of this process will close. Unsaved work will be lost.	이 프로세스의 모든 창이 닫히고 저장하지 않은 작업이 사라집니다.
+Almost Maximize	거의 최대화
+Always allow	항상 허용
+Amber	호박색
+Animals & Nature	동물 및 자연
+Appearance	화면 모드
+Application	응용 프로그램
+Application changed or Windows denied access.	앱이 변경되었거나 Windows에서 액세스를 거부했습니다.
+Applications	응용 프로그램
+Apply Layout	레이아웃 적용
+Argument	검색어
+Ask Quick AI…	Quick AI에 질문…
+Ask a question to start a conversation.	질문을 입력해 대화를 시작하세요.
+Assigned shortcuts	할당된 단축키
+Assistant	어시스턴트
+Auto-join meetings	회의에 자동 참가
+Automatic updates	자동 업데이트
+Back	뒤로
+Background Processes	백그라운드 프로세스
+Background process	백그라운드 프로세스
+Background transparency	배경 투명도
+Backspace to clear	Backspace로 지우기
+Battery	배터리
+Blue	파랑
+Bottom Half	하단 절반
+Bottom Left Quarter	왼쪽 하단 4분의 1
+Bottom Right Quarter	오른쪽 하단 4분의 1
+CANCELLED	취소됨
+Cached	캐시됨
+Calculator	계산기
+Calculator History	계산기 기록
+Calendar	캘린더
+Calendar file (.ics)	캘린더 파일 (.ics)
+Calendar subscription	캘린더 구독
+Cancel	취소
+Cancel Timer	타이머 취소
+Cancel timer?	타이머를 취소할까요?
+Capture Window Layout	윈도우 레이아웃 캡처
+Center	가운데
+Center Half	가운데 절반
+Center Third	가운데 3분의 1
+Center Two Thirds	가운데 3분의 2
+Change	변경
+Chat	채팅
+Chat History	채팅 기록
+Check for Updates	업데이트 확인
+Checking…	확인 중…
+Choose	선택
+Choose a shortcut	단축키 선택
+Clean Up Whitespace and Paste	공백 정리 후 붙여넣기
+Clear	지우기
+Clear Recent Searches	최근 검색 지우기
+Clipboard	클립보드
+Clipboard Entry	클립보드 항목
+Clipboard History	클립보드 기록
+Clipboard history	클립보드 기록
+Clipboard history is empty	클립보드 기록이 비어 있습니다
+Clipboard history paused for this session	이번 세션에서 클립보드 기록이 일시 중지되었습니다
+Clipboard is busy	클립보드 사용 중
+Close Preview	미리 보기 닫기
+Close all matching windows? Save your work first.	해당 창을 모두 닫을까요? 먼저 작업을 저장하세요.
+Cloud Sync	클라우드 동기화
+Command	명령
+Commands	명령
+Compact	간소화
+Confirm	확인
+Confirm action	작업 확인
+Connecting…	연결 중…
+Continue	계속
+Copy Deeplink	딥 링크 복사
+Copy Definition	정의 복사
+Copy Link	링크 복사
+Copy Path	경로 복사
+Copy Result	결과 복사
+Copy to Clipboard	클립보드에 복사
+Could not close application	앱을 닫을 수 없습니다
+Could not open application	앱을 열 수 없습니다
+Could not save timer	타이머를 저장할 수 없습니다
+Create Custom Command	사용자 지정 명령 생성
+Create Event	이벤트 생성
+Create Note	메모 생성
+Create Quick Action	빠른 동작 만들기
+Create Quicklink	빠른 링크 생성
+Create Room	룸 생성
+Create Snippet	스니펫 생성
+Custom Command	사용자 명령
+Custom Commands	사용자 지정 명령
+Custom shell commands	사용자 지정 명령
+DESCRIPTION	설명
+Dark	다크
+Date	날짜
+Date & Time	날짜 및 시간
+Default	기본
+Define Word	단어 정의
+Delete	삭제
+Details	세부 사항
+Dictionary	사전
+Display	디스플레이
+EDIT	편집
+Edit	편집
+Edit Entry	항목 편집
+Emoji & Symbols	이모티콘 및 기호
+Emoji skin tone	이모티콘 피부색
+Enable extensions	확장 프로그램 활성화
+Ends at	종료 시간
+English	영어식
+Enter Room	룸 입장
+Enter a number from 0 to 100	0~100 사이 숫자를 입력하세요
+Enter an English word	영어 단어 입력
+Expanded	확장됨
+Export Quicklinks	빠른 링크 내보내기
+Extensions	확장 프로그램
+Extract Links and Paste	링크 추출 후 붙여넣기
+Fallbacks	검색 동작
+Favorites	즐겨찾기
+Features	기능
+File	파일
+File Search	파일 검색
+Files	파일
+Files & Folders	파일 및 폴더
+Find a widget…	위젯 검색…
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.	검색창에서 앱을 찾고 명령을 실행하고 계산할 수 있습니다.
+Find hidden items…	숨겨진 항목 검색…
+First Third	첫 번째 3분의 1
+First Three Fourths	첫 번째 4분의 3
+First Two Thirds	첫 번째 3분의 2
+Fix Grammar	문법 수정
+Flags	깃발
+Focus	집중
+Food & Drink	음식 및 음료
+Force Quit	강제 종료
+Force Quit Applications	앱 강제 종료
+Frequently Used	자주 사용
+General	일반
+Get Started	시작하기
+Hex	16진수
+Hibernate	최대 절전 모드
+Hibernate is unavailable. Check Windows power settings.	최대 절전 모드를 사용할 수 없습니다. 전원 설정을 확인하세요.
+Hide from Search	검색에서 가리기
+History	기록
+Image	이미지
+Images	이미지
+Import Quicklinks	빠른 링크 가져오기
+Installed	설치됨
+Interface size	인터페이스 크기
+Join Meeting	회의 참가
+Join Next Meeting	다음 미팅 참가
+Join before start	시작 전에 참가
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.	복사한 텍스트, 파일, 이미지의 기록을 저장합니다. 민감한 정보가 포함될 수 있으며 이 PC에 암호화 없이 저장됩니다.
+Keyboard	키보드
+Language	언어
+Last Third	마지막 3분의 1
+Last Three Fourths	마지막 4분의 3
+Last Two Thirds	마지막 3분의 2
+Launch at sign-in	로그인 시 시작
+Launcher	런처
+Left Half	왼쪽 절반
+Light	라이트
+Loading preview…	미리 보기 로드 중…
+Lock Screen	화면 잠금
+Look up a word…	단어 검색…
+Looking up…	찾는 중…
+MCP Servers	MCP 서버
+Make Larger	더 크게 만들기
+Make Smaller	더 작게 만들기
+Manage Widgets	위젯 관리
+Maximize	최대화
+Maximize Height	높이 최대화
+Maximize Width	너비 최대화
+Meeting	미팅
+Meeting Details	회의 세부 정보
+Memory Usage	메모리 사용량
+Mint	민트
+Model	모델
+Move Down	아래로 이동
+Move Favorite Down	즐겨찾기 아래로 이동
+Move Favorite Up	즐겨찾기 위로 이동
+Move Left	왼쪽으로 이동
+Move Right	오른쪽으로 이동
+Move Up	위로 이동
+Move to Bottom Edge	아래쪽 가장자리로 이동
+Move to Left Edge	왼쪽 가장자리로 이동
+Move to Next Display	다음 디스플레이로 이동
+Move to Previous Display	이전 디스플레이로 이동
+Move to Right Edge	오른쪽 가장자리로 이동
+Move to Top Edge	위쪽 가장자리로 이동
+Move to Trash	휴지통으로 이동
+My Schedule	내 일정
+New Window	새 창
+Next	다음
+Next Track	다음 트랙
+No applications to quit	종료할 앱 없음
+No items yet	아직 항목이 없습니다
+No links found	링크를 찾을 수 없음
+No matching actions	일치하는 동작 없음
+No results	결과 없음
+No standard menu in this window	이 창에 표준 메뉴가 없습니다
+No text to paste	붙여넣을 텍스트 없음
+Not Responding	응답 없음
+Note title	메모 제목
+Notes	메모
+Objects	사물
+Off	꺼짐
+OneDrive or synced folder	OneDrive 또는 동기화 폴더
+Open	열기
+Open Application	앱 열기
+Open Camera	카메라 열기
+Open Extensions Folder	확장 폴더 열기
+Open File	파일 열기
+Open Folder	폴더 열기
+Open Note	메모 열기
+Open Quicklink	빠른 링크 열기
+Open Setting	설정 열기
+Open Settings	설정 열기
+Open Widget	위젯 열기
+Open in Browser	웹 브라우저에서 열기
+Opening animation	열기 애니메이션
+Paste	붙여넣기
+Paste Emoji	이모지 붙여넣기
+Paste Sequentially	순차적으로 붙여넣기
+Paste as Lowercase	소문자로 붙여넣기
+Paste as Plain Text	일반 텍스트로 붙여넣기
+Paste as Title Case	첫 글자를 대문자로 붙여넣기
+Paste as Uppercase	대문자로 붙여넣기
+Pause	일시 정지
+Paused	일시 중단됨
+Pinned	고정됨
+Play / Pause	재생 / 일시 정지
+Preferences	환경설정
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.	Ctrl+K로 결과의 동작을 보고 Ctrl+,로 설정을 엽니다. 트레이 아이콘으로 언제든지 Tinycast를 다시 열 수 있습니다.
+Press Ctrl+N to create one	Ctrl+N을 눌러 새로 만들기
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.	어디서든 이 단축키로 Tinycast를 열고 닫을 수 있습니다. 나중에 설정에서 변경할 수 있습니다.
+Preview unavailable	미리 보기 불가
+Previous Search	이전 검색
+Previous Track	이전 트랙
+Quick AI	빠른 AI
+Quick Actions	빠른 동작
+Quick Look	훑어보기
+Quicklinks	빠른 링크
+Quit Application	응용 프로그램 종료
+Quit Tinycast	Tinycast 종료
+Read classic Outlook calendar	클래식 Outlook 일정 읽기
+Reasonable Size	적당한 크기
+Refresh Exchange Rates	환율 새로 고침
+Refresh List	목록 새로 고침
+Reload Extensions	확장 다시 로드
+Remember recent searches	최근 검색 저장
+Remove	제거
+Reset	재설정
+Restart	재시동
+Restart Application	응용 프로그램 다시 시작
+Restart cancelled	다시 시작 취소됨
+Restart this PC?	이 PC를 다시 시작할까요?
+Restore Note	메모 복원
+Restore Window	윈도우 복원
+Results	결과
+Rewrite	다시 쓰기
+Right Half	오른쪽 절반
+Rooms	룸
+Rose	장미색
+Run Action	동작 실행
+Run Command	명령 실행
+Run Shell Command	셸 명령 실행
+Run as Administrator	관리자 권한으로 실행
+Running Applications	실행 중인 앱
+STATUS	상태
+Save as Snippet	스니펫으로 저장
+Save your work first. Press Ctrl+Enter to confirm.	작업을 저장하고 Ctrl+Enter로 확인하세요.
+Search	검색
+Search Custom Commands	사용자 지정 명령 검색
+Search Files	파일 검색
+Search MCP servers…	MCP 서버 검색…
+Search Menu Bar Items	메뉴 막대 항목 검색
+Search Notes	메모 검색
+Search Quicklinks	빠른 링크 검색
+Search Settings	설정 검색
+Search Snippets	스니펫 검색
+Search actions…	동작 검색…
+Search assigned shortcuts…	단축어 검색…
+Search calculator history…	계산 기록 검색…
+Search clipboard history…	클립보드 기록 검색…
+Search conversations…	채팅 검색…
+Search custom commands…	사용자 지정 명령 검색…
+Search deleted notes…	삭제된 메모 검색…
+Search emoji and symbols…	이모티콘 및 기호 검색…
+Search events…	일정 검색…
+Search files and folders…	파일 및 폴더 검색…
+Search for apps and commands…	앱 및 명령 검색…
+Search menu items…	메뉴 막대 항목 검색…
+Search notes…	메모 검색…
+Search quicklinks…	빠른 링크 검색…
+Search running applications…	실행 중인 앱 검색…
+Search settings…	설정 검색
+Search snippets…	스니펫 검색…
+Search the Web	웹 검색
+Search timers…	타이머 검색…
+Searching…	검색 중…
+Select Application	앱 선택
+Send	보내기
+Set Alias	별칭 설정
+Set Volume	음량 설정
+Set Volume to 0%	음량을 0%로 설정
+Set Volume to 100%	음량을 100%로 설정
+Set Volume to 25%	음량을 25%로 설정
+Set Volume to 50%	음량을 50%로 설정
+Set Volume to 75%	음량을 75%로 설정
+Set Volume…	음량 설정…
+Set shortcut	단축키 설정
+Settings	설정
+Shortcut	단축키
+Show Desktop	데스크탑 보기
+Show Notes	메모 보기
+Show Screen Saver	화면 보호기 보기
+Show in File Explorer	파일 탐색기에서 보기
+Show in Search	검색에 표시
+Show widgets	위젯
+Shut Down	시스템 종료
+Shut down this PC?	이 PC를 종료할까요?
+Sign Out	로그아웃
+Sign out of Windows?	Windows에서 로그아웃할까요?
+Skip	건너뛰기
+Sleep	절전 모드
+Sleep Displays	디스플레이 끄기
+Sleep is unavailable on this PC.	이 PC에서는 절전 모드를 사용할 수 없습니다.
+Smileys & People	스마일리 및 사람
+Snippets	스니펫
+Space	스페이스
+Start	시작
+Start Timer	타이머 시작
+Stop Response	응답 중지
+Stopped	중지됨
+Suggestions	제안
+Summarize	요약
+Support Tinycast	Tinycast 지원
+Switch Window	창 전환
+Switch Windows	윈도우 전환
+Switch Windows Backwards	역방향으로 윈도우 전환
+Switch room or layout…	레이아웃 검색…
+Switch to Application	앱으로 전환
+Switch windows…	열려 있는 윈도우 검색…
+Symbols	기호
+Syncing…	동기화 중…
+System	시스템
+System Action	시스템 동작
+System Actions	시스템 동작
+System Setting	시스템 설정 항목
+System Settings	시스템 설정
+System default	시스템 기본값
+Test connection	연결 테스트
+Text	텍스트
+Thinking…	생각 중…
+Timer	타이머
+Timer started	타이머 시작됨
+Timers	타이머
+Time’s up	시간이 다 됐습니다
+Tinycast Settings	Tinycast 설정
+Toggle Fullscreen	전체 화면 전환
+Toggle Microphone Mute	마이크 음소거 켜기/끄기
+Too many active timers	활성 타이머가 너무 많습니다
+Tool call rounds	도구 호출 횟수
+Top Half	상단 절반
+Top Left Quarter	왼쪽 상단 4분의 1
+Top Right Quarter	오른쪽 상단 4분의 1
+Translate	번역
+Travel & Places	여행 및 장소
+Try “12 km to mi”	“12 km to mi” 입력
+Try “timer 15m” in the launcher	런처에서 “timer 15m” 입력
+Type	종류
+Type a file name	파일 이름 입력
+Type a value…	값 입력…
+Unsaved work will be lost.	저장하지 않은 작업이 사라집니다.
+Updated {age}	{age} 업데이트됨
+Use MCP tools in Quick AI	Quick AI에서 MCP 도구 사용
+Violet	보라
+Volume from 0 to 100	음량 0~100
+WEEKLY	주간
+Waiting for the application to close	앱 종료 대기 중
+Welcome to Tinycast	Tinycast에 오신 것을 환영합니다
+Window Layouts	윈도우 레이아웃
+Window Management	윈도우 관리
+Window closed	창이 닫혔습니다
+Window management	창 관리
+Window mode	윈도우 모드
+Windows Settings	Windows 설정
+Windows denied this power action.	Windows에서 전원 작업을 거부했습니다.
+Windows update feed	Windows 업데이트 피드
+You	사용자
+You’re ready	준비 완료
+about	정보
+actions	동작
+agenda	일정
+ai	AI
+appearance	화면 모드
+argument	인수
+arguments	인수
+backup	백업
+calculator	계산기
+calculator history	계산기 기록
+calendar	캘린더
+chat	채팅
+clear	지우기
+clipboard	클립보드
+clipboard history	클립보드 기록
+color	색상
+columns	열
+command	명령
+commands	명령
+compact	간소화
+content	콘텐츠
+conversations	대화
+copy	복사
+copy link	링크 복사
+currency	통화
+dark	다크
+date	날짜
+default	기본
+description	설명
+dictation	받아쓰기
+dictionary	사전
+display	디스플레이
+emoji	이모티콘
+emoji skin tone	이모티콘 피부색
+export	내보내기
+extensions	확장 프로그램
+file	파일
+files	파일
+folder	폴더
+grid	격자
+hex	16진수
+hidden	가려짐
+input	입력
+language	언어
+later	나중에
+launcher	런처
+less than a minute ago	방금
+light	라이트
+link	링크
+lock screen	화면 잠금
+log out	로그아웃
+math	수학
+max	최대
+memory	메모리
+message	메시지
+messages	메시지
+model	모델
+move left	왼쪽으로 이동
+name	이름
+network	네트워크
+next	다음
+notes	메모
+now	지금
+offset	오프셋
+open	열기
+options	옵션
+paste	붙여넣기
+play	재생
+preferences	환경설정
+preview	미리보기
+provider	제공자
+quicklink	빠른 링크
+quicklinks	빠른 링크
+refresh	새로 고침
+required	필수
+restart	재시동
+rewrite	다시 쓰기
+search	검색
+search files	파일 검색
+servers	서버
+settings	설정
+shortcuts	단축키
+show desktop	데스크탑 보기
+sign out	로그아웃
+size	크기
+sleep	잠자기
+snippet	스니펫
+snippets	스니펫
+source	출처
+start	시작
+stop	중지
+summarize	요약
+support	지원
+system	시스템
+text	텍스트
+time	시간
+title	제목
+today	오늘
+translate	번역
+type	종류
+uninstall	제거
+unknown	알 수 없음
+value	값
+version	버전
+widgets	위젯
+window management	윈도우 관리
+window mode	윈도우 모드
+words	단어
+yesterday	어제

@@ -1,0 +1,512 @@
+ item	 элемент
+ items	 элементов
+% used	% занято
+AI Chat History	История чатов ИИ
+AI Chat Sessions	Чаты с ИИ
+API key	Ключ API
+About Tinycast	О Tinycast
+Accent color	Цвет акцента
+Accessibility	Универсальный доступ
+Actions	Действия
+Activity	Активность
+Add	Добавить
+Add HTTP Server	Добавить HTTP-сервер
+Add Local Server	Добавить локальный сервер
+Agenda	Повестка дня
+All Types	Все типы
+All windows of this process will close. Unsaved work will be lost.	Все окна этого процесса закроются. Несохранённые изменения будут потеряны.
+Almost Maximize	Почти развернуть
+Always allow	Всегда разрешать
+Amber	Янтарный
+Animals & Nature	Животные и природа
+Appearance	Оформление
+Application	Приложение
+Application changed or Windows denied access.	Приложение изменилось или Windows отказала в доступе.
+Applications	Приложения
+Apply Layout	Применить макет
+Argument	Запрос
+Ask Quick AI…	Спросить Quick AI…
+Ask a question to start a conversation.	Задайте вопрос, чтобы начать беседу.
+Assigned shortcuts	Назначенные сочетания клавиш
+Assistant	Ассистент
+Auto-join meetings	Автоматически входить во встречи
+Automatic updates	Автообновление
+Back	Назад
+Background Processes	Фоновые процессы
+Background process	Фоновый процесс
+Background transparency	Прозрачность фона
+Backspace to clear	Backspace для сброса
+Battery	Батарея
+Blue	Синий
+Bottom Half	Нижняя половина
+Bottom Left Quarter	Нижняя левая четверть
+Bottom Right Quarter	Нижняя правая четверть
+CANCELLED	Отменено
+Cached	Из кэша
+Calculator	Калькулятор
+Calculator History	История калькулятора
+Calendar	Календарь
+Calendar file (.ics)	Файл календаря (.ics)
+Calendar subscription	Подписка на календарь
+Cancel	Отменить
+Cancel Timer	Отменить таймер
+Cancel timer?	Отменить таймер?
+Capture Window Layout	Запомнить раскладку окон
+Center	По центру
+Center Half	Половина по центру
+Center Third	Треть по центру
+Center Two Thirds	Две трети по центру
+Change	Изменить
+Chat	Чат
+Chat History	История чатов
+Check for Updates	Проверить обновления
+Checking…	Проверка…
+Choose	Выбрать
+Choose a shortcut	Выберите сочетание клавиш
+Clean Up Whitespace and Paste	Убрать лишние пробелы и вставить
+Clear	Очистить
+Clear Recent Searches	Очистить историю поиска
+Clipboard	Буфер обмена
+Clipboard Entry	Запись буфера обмена
+Clipboard History	История буфера обмена
+Clipboard history	История буфера обмена
+Clipboard history is empty	История буфера обмена пуста
+Clipboard history paused for this session	История буфера обмена приостановлена до конца сеанса
+Clipboard is busy	Буфер обмена занят
+Close Preview	Закрыть предпросмотр
+Close all matching windows? Save your work first.	Закрыть все окна приложения? Сначала сохраните работу.
+Cloud Sync	Облачная синхронизация
+Command	Команда
+Commands	Команды
+Compact	Компактный
+Confirm	Подтвердить
+Confirm action	Подтвердить действие
+Connecting…	Подключение…
+Continue	Продолжить
+Copy Deeplink	Скопировать deeplink
+Copy Definition	Скопировать определение
+Copy Link	Скопировать ссылку
+Copy Path	Скопировать путь
+Copy Result	Копировать результат
+Copy to Clipboard	Скопировать в буфер обмена
+Could not close application	Не удалось закрыть приложение
+Could not open application	Не удалось открыть приложение
+Could not save timer	Не удалось сохранить таймер
+Create Custom Command	Создать свою команду
+Create Event	Создать событие
+Create Note	Создать заметку
+Create Quick Action	Создать быстрое действие
+Create Quicklink	Создать быструю ссылку
+Create Room	Создать комнату
+Create Snippet	Создать сниппет
+Custom Command	Пользовательская команда
+Custom Commands	Свои команды
+Custom shell commands	Свои команды
+DESCRIPTION	Описание
+Dark	Тёмное
+Date	Дата
+Date & Time	Дата и время
+Default	По умолчанию
+Define Word	Определить слово
+Delete	Удалить
+Details	Подробности
+Dictionary	Словарь
+Display	Дисплей
+EDIT	Править
+Edit	Править
+Edit Entry	Править запись
+Emoji & Symbols	Эмодзи и символы
+Emoji skin tone	Оттенок кожи эмодзи
+Enable extensions	Включить расширения
+Ends at	Окончание в
+English	Английский
+Enter Room	Войти в комнату
+Enter a number from 0 to 100	Введите число от 0 до 100
+Enter an English word	Введите слово на английском
+Expanded	Развёрнутый
+Export Quicklinks	Экспортировать быстрые ссылки
+Extensions	Расширения
+Extract Links and Paste	Извлечь ссылки и вставить
+Fallbacks	Действия поиска
+Favorites	Избранное
+Features	Функции
+File	Файл
+File Search	Поиск файлов
+Files	Файлы
+Files & Folders	Файлы и папки
+Find a widget…	Найти виджет…
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.	Ищите приложения, запускайте команды и выполняйте расчёты прямо в строке поиска.
+Find hidden items…	Поиск скрытых элементов…
+First Third	Первая треть
+First Three Fourths	Первые три четверти
+First Two Thirds	Первые две трети
+Fix Grammar	Исправить грамматику
+Flags	Флаги
+Focus	Фокус
+Food & Drink	Еда и напитки
+Force Quit	Завершить принудительно
+Force Quit Applications	Завершить приложения принудительно
+Frequently Used	Часто используемые
+General	Основные
+Get Started	Начать
+Hibernate	Гибернация
+Hibernate is unavailable. Check Windows power settings.	Гибернация недоступна. Проверьте параметры питания.
+Hide from Search	Скрыть из поиска
+History	История
+Image	Изображение
+Images	Изображения
+Import Quicklinks	Импортировать быстрые ссылки
+Installed	Установленные
+Interface size	Размер интерфейса
+Join Meeting	Присоединиться
+Join Next Meeting	Присоединиться к следующей встрече
+Join before start	Войти до начала
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.	Сохраняйте историю скопированного текста, файлов и изображений. Она может содержать личные данные и хранится на этом ПК без шифрования.
+Keyboard	Клавиатура
+Language	Язык
+Last Third	Последняя треть
+Last Three Fourths	Последние три четверти
+Last Two Thirds	Последние две трети
+Launch at sign-in	Запуск при входе
+Launcher	Лаунчер
+Left Half	Левая половина
+Light	Светлое
+Loading preview…	Загрузка предпросмотра…
+Lock Screen	Заблокировать экран
+Look up a word…	Найти слово…
+Looking up…	Поиск в словаре…
+MCP Servers	Серверы MCP
+Make Larger	Увеличить
+Make Smaller	Уменьшить
+Manage Widgets	Управление виджетами
+Maximize	Развернуть
+Maximize Height	Развернуть по высоте
+Maximize Width	Развернуть по ширине
+Meeting	Встреча
+Meeting Details	Сведения о встрече
+Memory Usage	Использование памяти
+Mint	Мятный
+Model	Модель
+Move Down	Переместить вниз
+Move Favorite Down	Переместить избранное вниз
+Move Favorite Up	Переместить избранное вверх
+Move Left	Переместить влево
+Move Right	Переместить вправо
+Move Up	Переместить вверх
+Move to Bottom Edge	Переместить к нижнему краю
+Move to Left Edge	Переместить к левому краю
+Move to Next Display	Переместить на следующий дисплей
+Move to Previous Display	Переместить на предыдущий дисплей
+Move to Right Edge	Переместить к правому краю
+Move to Top Edge	Переместить к верхнему краю
+Move to Trash	Переместить в Корзину
+My Schedule	Моё расписание
+New Window	Новое окно
+Next	Далее
+Next Track	Следующий трек
+No applications to quit	Нет приложений для завершения
+No items yet	Здесь пока пусто
+No links found	Ссылки не найдены
+No matching actions	Нет подходящих действий
+No results	Нет результатов
+No standard menu in this window	В этом окне нет стандартного меню
+No text to paste	Нет текста для вставки
+Not Responding	Не отвечает
+Note title	Название заметки
+Notes	Заметки
+Objects	Объекты
+Off	Выкл.
+OneDrive or synced folder	OneDrive или папка синхронизации
+Open	Открыть
+Open Application	Открыть приложение
+Open Camera	Открыть камеру
+Open Extensions Folder	Открыть папку расширений
+Open File	Открыть файл
+Open Folder	Открыть папку
+Open Note	Открыть заметку
+Open Quicklink	Открыть быструю ссылку
+Open Setting	Открыть настройку
+Open Settings	Открыть настройки
+Open Widget	Открыть виджет
+Open in Browser	Открыть в браузере
+Opening animation	Анимация открытия
+Paste	Вставить
+Paste Emoji	Вставить эмодзи
+Paste Sequentially	Вставлять последовательно
+Paste as Lowercase	Вставить строчными буквами
+Paste as Plain Text	Вставить как простой текст
+Paste as Title Case	Вставить с прописных букв
+Paste as Uppercase	Вставить заглавными буквами
+Pause	Пауза
+Paused	Приостановлено
+Pinned	Закреплённые
+Play / Pause	Воспроизведение / Пауза
+Preferences	Параметры
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.	Нажмите Ctrl+K для действий с результатом или Ctrl+, для настроек. Открыть Tinycast можно и через значок в области уведомлений.
+Press Ctrl+N to create one	Нажмите Ctrl+N, чтобы создать запись
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.	Эти клавиши открывают и закрывают Tinycast в любом приложении. Позже их можно изменить в настройках.
+Preview unavailable	Предпросмотр недоступен
+Previous Search	Предыдущий запрос
+Previous Track	Предыдущий трек
+Quick AI	Быстрый ИИ
+Quick Actions	Быстрые действия
+Quick Look	Быстрый просмотр
+Quicklinks	Быстрые ссылки
+Quit Application	Завершить приложение
+Quit Tinycast	Завершить Tinycast
+Read classic Outlook calendar	Читать календарь классического Outlook
+Reasonable Size	Разумный размер
+Refresh Exchange Rates	Обновить курсы валют
+Refresh List	Обновить список
+Reload Extensions	Обновить расширения
+Remember recent searches	Запоминать недавние запросы
+Remove	Удалить
+Reset	Сбросить
+Restart	Перезагрузить
+Restart Application	Перезапустить приложение
+Restart cancelled	Перезапуск отменён
+Restart this PC?	Перезагрузить компьютер?
+Restore Note	Восстановить заметку
+Restore Window	Восстановить окно
+Results	Результаты
+Rewrite	Переписать
+Right Half	Правая половина
+Rooms	Комнаты
+Rose	Розовый
+Run Action	Выполнить действие
+Run Command	Выполнить команду
+Run Shell Command	Выполнить команду оболочки
+Run as Administrator	Запуск от имени администратора
+Running Applications	Запущенные приложения
+STATUS	Статус
+Save as Snippet	Сохранить как фрагмент
+Save your work first. Press Ctrl+Enter to confirm.	Сохраните работу. Нажмите Ctrl+Enter для подтверждения.
+Search	Поиск
+Search Custom Commands	Поиск своих команд
+Search Files	Поиск файлов
+Search MCP servers…	Поиск серверов MCP…
+Search Menu Bar Items	Поиск по пунктам строки меню
+Search Notes	Поиск заметок
+Search Quicklinks	Поиск быстрых ссылок
+Search Settings	Поиск настроек
+Search Snippets	Поиск сниппетов
+Search actions…	Поиск действий…
+Search assigned shortcuts…	Поиск сочетаний клавиш…
+Search calculator history…	Поиск в истории вычислений…
+Search clipboard history…	Поиск в истории буфера обмена…
+Search conversations…	Поиск чатов…
+Search custom commands…	Поиск своих команд…
+Search deleted notes…	Поиск удалённых заметок…
+Search emoji and symbols…	Поиск эмодзи и символов…
+Search events…	Поиск по расписанию…
+Search files and folders…	Поиск файлов и папок…
+Search for apps and commands…	Поиск приложений и команд…
+Search menu items…	Поиск по пунктам строки меню…
+Search notes…	Поиск заметок…
+Search quicklinks…	Поиск быстрых ссылок…
+Search running applications…	Поиск запущенных приложений…
+Search settings…	Поиск по настройкам
+Search snippets…	Поиск сниппетов…
+Search the Web	Поиск в интернете
+Search timers…	Поиск таймеров…
+Searching…	Поиск…
+Select Application	Выбрать приложение
+Send	Отправить
+Set Alias	Задать псевдоним
+Set Volume	Задать громкость
+Set Volume to 0%	Задать громкость 0%
+Set Volume to 100%	Задать громкость 100%
+Set Volume to 25%	Задать громкость 25%
+Set Volume to 50%	Задать громкость 50%
+Set Volume to 75%	Задать громкость 75%
+Set Volume…	Задать громкость…
+Set shortcut	Назначить
+Settings	Настройки
+Shortcut	Сочетание клавиш
+Show Desktop	Показать рабочий стол
+Show Notes	Показать заметки
+Show Screen Saver	Показать заставку
+Show in File Explorer	Показать в проводнике
+Show in Search	Показывать в поиске
+Show widgets	Виджеты
+Shut Down	Выключить
+Shut down this PC?	Выключить компьютер?
+Sign Out	Выйти из системы
+Sign out of Windows?	Выйти из Windows?
+Skip	Пропустить
+Sleep	Спящий режим
+Sleep Displays	Выключить экраны
+Sleep is unavailable on this PC.	Спящий режим недоступен.
+Smileys & People	Смайлики и люди
+Snippets	Сниппеты
+Space	Пробел
+Start	Начало
+Start Timer	Запустить таймер
+Stop Response	Остановить ответ
+Stopped	Остановлен
+Suggestions	Предложения
+Summarize	Кратко изложить
+Support Tinycast	Поддержать Tinycast
+Switch Window	Переключить окно
+Switch Windows	Переключать окна
+Switch Windows Backwards	Переключать окна в обратном порядке
+Switch room or layout…	Поиск раскладок…
+Switch to Application	Перейти в приложение
+Switch windows…	Поиск открытых окон…
+Symbols	Символы
+Syncing…	Синхронизация…
+System	Системный
+System Action	Системное действие
+System Actions	Системные действия
+System Setting	Системная настройка
+System Settings	Системные настройки
+System default	Системный язык
+Test connection	Проверить подключение
+Text	Текст
+Thinking…	Размышление…
+Timer	Таймер
+Timer started	Таймер запущен
+Timers	Таймеры
+Time’s up	Время вышло
+Tinycast Settings	Настройки Tinycast
+Toggle Fullscreen	Переключить полноэкранный режим
+Toggle Microphone Mute	Включить или выключить микрофон
+Too many active timers	Слишком много активных таймеров
+Tool call rounds	Раунды вызова инструментов
+Top Half	Верхняя половина
+Top Left Quarter	Верхняя левая четверть
+Top Right Quarter	Верхняя правая четверть
+Translate	Перевести
+Travel & Places	Путешествия и места
+Try “12 km to mi”	Введите «12 km to mi»
+Try “timer 15m” in the launcher	Введите «timer 15m» в строке запуска
+Type	Тип
+Type a file name	Введите имя файла
+Type a value…	Введите значение…
+Unsaved work will be lost.	Несохранённые изменения будут потеряны.
+Updated {age}	Обновлено {age}
+Use MCP tools in Quick AI	Инструменты MCP в Quick AI
+Violet	Фиолетовый
+Volume from 0 to 100	Громкость от 0 до 100
+WEEKLY	Неделя
+Waiting for the application to close	Ожидание закрытия приложения
+Welcome to Tinycast	Добро пожаловать в Tinycast
+Window Layouts	Раскладки окон
+Window Management	Управление окнами
+Window closed	Окно закрыто
+Window management	Управление окнами
+Window mode	Режим окна
+Windows Settings	Параметры Windows
+Windows denied this power action.	Windows запретила это действие.
+Windows update feed	Источник обновлений Windows
+You	Вы
+You’re ready	Всё готово
+about	О программе
+actions	Действия
+agenda	Повестка дня
+ai	ИИ
+appearance	Оформление
+argument	Аргумент
+arguments	Аргументы
+backup	Резервная копия
+calculator	Калькулятор
+calculator history	История калькулятора
+calendar	Календарь
+chat	Чат
+clear	Очистить
+clipboard	Буфер обмена
+clipboard history	История буфера обмена
+color	Цвет
+columns	Столбцы
+command	Команда
+commands	Команды
+compact	Компактный
+content	Содержимое
+conversations	Разговоры
+copy	Скопировать
+copy link	Скопировать ссылку
+currency	Валюта
+dark	Тёмное
+date	Дата
+default	По умолчанию
+description	Описание
+dictation	Диктовка
+dictionary	Словарь
+display	Дисплей
+emoji	Эмодзи
+emoji skin tone	Оттенок кожи эмодзи
+export	Экспортировать
+extensions	Расширения
+file	Файл
+files	Файлы
+folder	Папка
+grid	Сетка
+hex	Hex
+hidden	Скрыто
+input	Ввод
+language	Язык
+later	Позже
+launcher	Лаунчер
+less than a minute ago	менее минуты назад
+light	Светлое
+link	Ссылка
+lock screen	Заблокировать экран
+log out	Завершить сеанс
+math	Математика
+max	Максимум
+memory	Память
+message	Сообщение
+messages	Сообщения
+model	Модель
+move left	Переместить влево
+name	Имя
+network	Сеть
+next	Далее
+notes	Заметки
+now	Сейчас
+offset	Смещение
+open	Открыть
+options	Параметры
+paste	Вставить
+play	Воспроизвести
+preferences	Параметры
+preview	Предпросмотр
+provider	Провайдер
+quicklink	Быстрая ссылка
+quicklinks	Быстрые ссылки
+refresh	Обновить
+required	Обязательно
+restart	Перезагрузить
+rewrite	Переписать
+search	Поиск
+search files	Поиск файлов
+servers	Серверы
+settings	Настройки
+shortcuts	Сочетания клавиш
+show desktop	Показать рабочий стол
+sign out	Выйти
+size	Размер
+sleep	Режим сна
+snippet	Сниппет
+snippets	Сниппеты
+source	Источник
+start	Начало
+stop	Остановить
+summarize	Кратко изложить
+support	Поддержать
+system	Системный
+text	Текст
+time	Время
+title	Заголовок
+today	Сегодня
+translate	Перевести
+type	Тип
+uninstall	Удалить
+unknown	неизвестна
+value	Значение
+version	Версия
+widgets	Виджеты
+window management	Управление окнами
+window mode	Режим окна
+words	Слова
+yesterday	Вчера

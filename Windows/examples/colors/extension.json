@@ -1,0 +1,15 @@
+{
+    "api": "1.0",
+    "id": "colors",
+    "name": "Palette Colors",
+    "version": "1.0.0",
+    "description": "Search the Tinycast accent colors and copy a hex code.",
+    "permissions": ["clipboard-write"],
+    "commands": [
+        {
+            "name": "browse",
+            "title": "Browse Palette Colors",
+            "mode": "view"
+        }
+    ]
+}

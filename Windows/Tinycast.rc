@@ -1,0 +1,12 @@
+#include <windows.h>
+1 ICON "build\\Tinycast.ico"
+1 RT_MANIFEST "Tinycast.manifest"
+2 RCDATA "..\\Tinycast\\Features\\Emoji\\Model\\EmojiData.generated.swift"
+100 RCDATA "i18n\\de.tsv"
+101 RCDATA "i18n\\es.tsv"
+102 RCDATA "i18n\\fr.tsv"
+103 RCDATA "i18n\\ja.tsv"
+104 RCDATA "i18n\\ko.tsv"
+105 RCDATA "i18n\\pt.tsv"
+106 RCDATA "i18n\\ru.tsv"
+107 RCDATA "i18n\\zh-Hans.tsv"

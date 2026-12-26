@@ -1,0 +1,513 @@
+ item	 项
+ items	 项
+% used	% 已用
+AI Chat History	AI 聊天记录
+AI Chat Sessions	AI 聊天会话
+API key	API 密钥
+About Tinycast	关于 Tinycast
+Accent color	强调色
+Accessibility	辅助功能
+Actions	操作
+Activity	活动
+Add	添加
+Add HTTP Server	添加 HTTP 服务器
+Add Local Server	添加本地服务器
+Agenda	日程
+All Types	所有类型
+All windows of this process will close. Unsaved work will be lost.	此进程的所有窗口都将关闭。未保存的更改将丢失。
+Almost Maximize	接近最大化
+Always allow	始终允许
+Amber	琥珀色
+Animals & Nature	动物与自然
+Appearance	外观
+Application	App
+Application changed or Windows denied access.	应用已更改或 Windows 拒绝了访问。
+Applications	App
+Apply Layout	应用布局
+Argument	搜索词
+Ask Quick AI…	询问 Quick AI…
+Ask a question to start a conversation.	输入问题即可开始对话。
+Assigned shortcuts	已分配的快捷键
+Assistant	助手
+Auto-join meetings	自动加入会议
+Automatic updates	自动更新
+Back	返回
+Background Processes	后台进程
+Background process	后台进程
+Background transparency	背景透明度
+Backspace to clear	按退格键清除
+Battery	电池
+Blue	蓝色
+Bottom Half	下半部分
+Bottom Left Quarter	左下四分之一
+Bottom Right Quarter	右下四分之一
+CANCELLED	已取消
+Cached	已缓存
+Calculator	计算器
+Calculator History	计算器历史记录
+Calendar	日历
+Calendar file (.ics)	日历文件 (.ics)
+Calendar subscription	日历订阅
+Cancel	取消
+Cancel Timer	取消计时器
+Cancel timer?	取消计时器吗？
+Capture Window Layout	捕获窗口布局
+Center	居中
+Center Half	居中一半
+Center Third	居中三分之一
+Center Two Thirds	居中三分之二
+Change	更改
+Chat	聊天
+Chat History	聊天记录
+Check for Updates	检查更新
+Checking…	正在检查…
+Choose	选取
+Choose a shortcut	选择快捷键
+Clean Up Whitespace and Paste	清理空白并粘贴
+Clear	清除
+Clear Recent Searches	清除最近的搜索
+Clipboard	剪贴板
+Clipboard Entry	剪贴板条目
+Clipboard History	剪贴板历史记录
+Clipboard history	剪贴板历史记录
+Clipboard history is empty	剪贴板历史记录为空
+Clipboard history paused for this session	本次会话已暂停剪贴板历史记录
+Clipboard is busy	剪贴板正忙
+Close Preview	关闭预览
+Close all matching windows? Save your work first.	关闭所有匹配窗口吗？请先保存工作。
+Cloud Sync	云同步
+Command	命令
+Commands	命令
+Compact	紧凑
+Confirm	确认
+Confirm action	确认操作
+Connecting…	正在连接…
+Continue	继续
+Copy Deeplink	拷贝深层链接
+Copy Definition	拷贝释义
+Copy Link	拷贝链接
+Copy Path	拷贝路径
+Copy Result	复制结果
+Copy to Clipboard	拷贝到剪贴板
+Could not close application	无法关闭应用
+Could not open application	无法打开应用
+Could not save timer	无法保存计时器
+Create Custom Command	创建自定义命令
+Create Event	创建事件
+Create Note	创建笔记
+Create Quick Action	创建快捷操作
+Create Quicklink	创建快速链接
+Create Room	创建房间
+Create Snippet	创建文本片段
+Custom Command	自定义命令
+Custom Commands	自定义命令
+Custom shell commands	自定义命令
+DESCRIPTION	描述
+Dark	深色
+Date	日期
+Date & Time	日期与时间
+Default	默认
+Define Word	查询词义
+Delete	删除
+Details	详细信息
+Dictionary	词典
+Display	显示器
+EDIT	编辑
+Edit	编辑
+Edit Entry	编辑条目
+Emoji & Symbols	表情与符号
+Emoji skin tone	表情符号肤色
+Enable extensions	启用扩展
+Ends at	结束时间
+English	英语
+Enter Room	进入房间
+Enter a number from 0 to 100	请输入 0 到 100 的数字
+Enter an English word	请输入英文单词
+Expanded	展开
+Export Quicklinks	导出快速链接
+Extensions	扩展
+Extract Links and Paste	提取链接并粘贴
+Fallbacks	搜索操作
+Favorites	个人收藏
+Features	功能
+File	文件
+File Search	文件搜索
+Files	文件
+Files & Folders	文件和文件夹
+Find a widget…	查找小组件…
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.	在搜索栏中查找应用、运行命令和快速计算。
+Find hidden items…	查找隐藏项目…
+First Third	前三分之一
+First Three Fourths	前四分之三
+First Two Thirds	前三分之二
+Fix Grammar	修正语法
+Flags	旗帜
+Focus	专注
+Food & Drink	食物与饮料
+Force Quit	强制退出
+Force Quit Applications	强制退出应用
+Frequently Used	常用
+General	通用
+Get Started	开始使用
+Hex	十六进制
+Hibernate	休眠
+Hibernate is unavailable. Check Windows power settings.	休眠不可用。请检查 Windows 电源设置。
+Hide from Search	从搜索中隐藏
+History	历史记录
+Image	图像
+Images	图像
+Import Quicklinks	导入快速链接
+Installed	已安装
+Interface size	界面大小
+Join Meeting	加入会议
+Join Next Meeting	加入下一场会议
+Join before start	提前加入
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.	在本机保存复制的文本、文件和图像历史。记录可能包含敏感信息，并且会以未加密的形式存储在此电脑上。
+Keyboard	键盘
+Language	语言
+Last Third	后三分之一
+Last Three Fourths	后四分之三
+Last Two Thirds	后三分之二
+Launch at sign-in	登录时启动
+Launcher	启动器
+Left Half	左半部分
+Light	浅色
+Loading preview…	正在加载预览…
+Lock Screen	锁定屏幕
+Look up a word…	查询词语…
+Looking up…	正在查询…
+MCP Servers	MCP 服务器
+Make Larger	放大
+Make Smaller	缩小
+Manage Widgets	管理小组件
+Maximize	最大化
+Maximize Height	最大化高度
+Maximize Width	最大化宽度
+Meeting	会议
+Meeting Details	会议详情
+Memory Usage	内存使用量
+Mint	薄荷绿
+Model	模型
+Move Down	下移
+Move Favorite Down	下移个人收藏
+Move Favorite Up	上移个人收藏
+Move Left	左移
+Move Right	右移
+Move Up	上移
+Move to Bottom Edge	移到下边缘
+Move to Left Edge	移到左边缘
+Move to Next Display	移到下一个显示器
+Move to Previous Display	移到上一个显示器
+Move to Right Edge	移到右边缘
+Move to Top Edge	移到上边缘
+Move to Trash	移到废纸篓
+My Schedule	我的日程
+New Window	新建窗口
+Next	下一步
+Next Track	下一首
+No applications to quit	没有可退出的应用
+No items yet	暂无项目
+No links found	未找到链接
+No matching actions	没有匹配的操作
+No results	无结果
+No standard menu in this window	此窗口没有标准菜单
+No text to paste	没有可粘贴的文本
+Not Responding	未响应
+Note title	笔记标题
+Notes	笔记
+Objects	物件
+Off	关闭
+OneDrive or synced folder	OneDrive 或同步文件夹
+Open	打开
+Open Application	打开应用
+Open Camera	打开相机
+Open Extensions Folder	打开扩展文件夹
+Open File	打开文件
+Open Folder	打开文件夹
+Open Note	打开笔记
+Open Quicklink	打开快速链接
+Open Setting	打开设置
+Open Settings	打开设置
+Open Widget	打开小组件
+Open in Browser	在浏览器中打开
+Opening animation	打开动画
+Paste	粘贴
+Paste Emoji	粘贴表情
+Paste Sequentially	依次粘贴
+Paste as Lowercase	以小写粘贴
+Paste as Plain Text	粘贴为纯文本
+Paste as Title Case	以首字母大写粘贴
+Paste as Uppercase	以大写粘贴
+Pause	暂停
+Paused	已暂停
+Pinned	已置顶
+Play / Pause	播放 / 暂停
+Preferences	偏好设置
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.	按 Ctrl+K 查看结果操作，按 Ctrl+, 打开设置。随时点击托盘图标即可重新打开 Tinycast。
+Press Ctrl+N to create one	按 Ctrl+N 新建
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.	在任何位置按此快捷键打开或关闭 Tinycast。之后可以在设置中更改。
+Preview unavailable	无法预览
+Previous Search	上一次搜索
+Previous Track	上一首
+Quick AI	快速 AI
+Quick Actions	快速操作
+Quick Look	快速查看
+Quicklinks	快速链接
+Quit Application	退出 App
+Quit Tinycast	退出 Tinycast
+Read classic Outlook calendar	读取经典 Outlook 日历
+Reasonable Size	合理大小
+Refresh Exchange Rates	刷新汇率
+Refresh List	刷新列表
+Reload Extensions	重新加载扩展
+Remember recent searches	记住最近的搜索
+Remove	移除
+Reset	重置
+Restart	重新启动
+Restart Application	重新启动 App
+Restart cancelled	已取消重启
+Restart this PC?	重启此电脑吗？
+Restore Note	恢复笔记
+Restore Window	恢复窗口
+Results	结果
+Rewrite	改写
+Right Half	右半部分
+Rooms	房间
+Rose	玫瑰色
+Run Action	执行操作
+Run Command	运行命令
+Run Shell Command	运行 Shell 命令
+Run as Administrator	以管理员身份运行
+Running Applications	正在运行的应用
+STATUS	状态
+Save as Snippet	保存为片段
+Save your work first. Press Ctrl+Enter to confirm.	请先保存工作，然后按 Ctrl+Enter 确认。
+Search	搜索
+Search Custom Commands	搜索自定义命令
+Search Files	搜索文件
+Search MCP servers…	搜索 MCP 服务器…
+Search Menu Bar Items	搜索菜单栏项目
+Search Notes	搜索笔记
+Search Quicklinks	搜索快速链接
+Search Settings	搜索设置
+Search Snippets	搜索文本片段
+Search actions…	搜索操作…
+Search assigned shortcuts…	搜索快捷指令…
+Search calculator history…	搜索计算历史…
+Search clipboard history…	搜索剪贴板历史记录…
+Search conversations…	搜索聊天…
+Search custom commands…	搜索自定义命令…
+Search deleted notes…	搜索已删除的笔记…
+Search emoji and symbols…	搜索表情与符号…
+Search events…	搜索你的日程…
+Search files and folders…	搜索文件和文件夹…
+Search for apps and commands…	搜索 App 和命令…
+Search menu items…	搜索菜单栏项目…
+Search notes…	搜索笔记…
+Search quicklinks…	搜索快速链接…
+Search running applications…	搜索正在运行的应用…
+Search settings…	搜索设置
+Search snippets…	搜索文本片段…
+Search the Web	搜索网页
+Search timers…	搜索计时器…
+Searching…	正在搜索…
+Select Application	选择应用
+Send	发送
+Set Alias	设置别名
+Set Volume	设定音量
+Set Volume to 0%	将音量设为 0%
+Set Volume to 100%	将音量设为 100%
+Set Volume to 25%	将音量设为 25%
+Set Volume to 50%	将音量设为 50%
+Set Volume to 75%	将音量设为 75%
+Set Volume…	设定音量…
+Set shortcut	设置快捷键
+Settings	设置
+Shortcut	快捷键
+Show Desktop	显示桌面
+Show Notes	显示笔记
+Show Screen Saver	显示屏幕保护程序
+Show in File Explorer	在文件资源管理器中显示
+Show in Search	在搜索中显示
+Show widgets	小组件
+Shut Down	关机
+Shut down this PC?	关闭此电脑吗？
+Sign Out	注销
+Sign out of Windows?	注销 Windows 吗？
+Skip	跳过
+Sleep	睡眠
+Sleep Displays	关闭显示器
+Sleep is unavailable on this PC.	此电脑不支持睡眠。
+Smileys & People	表情与人物
+Snippets	文本片段
+Space	空格
+Start	开始
+Start Timer	启动计时器
+Stop Response	停止回复
+Stopped	已停止
+Suggestions	建议
+Summarize	总结
+Support Tinycast	支持 Tinycast
+Switch Window	切换窗口
+Switch Windows	切换窗口
+Switch Windows Backwards	反向切换窗口
+Switch room or layout…	搜索布局…
+Switch to Application	切换到应用
+Switch windows…	搜索已打开的窗口…
+Symbols	符号
+Syncing…	正在同步…
+System	系统
+System Action	系统操作
+System Actions	系统操作
+System Setting	系统设置项
+System Settings	系统设置
+System default	系统默认
+Test connection	测试连接
+Text	文本
+Thinking…	正在思考…
+Timer	计时器
+Timer started	计时器已启动
+Timers	计时器
+Time’s up	时间到
+Tinycast Settings	Tinycast 设置
+Toggle Fullscreen	切换全屏幕
+Toggle Microphone Mute	切换麦克风静音
+Too many active timers	运行中的计时器过多
+Tool call rounds	工具调用轮次
+Top Half	上半部分
+Top Left Quarter	左上四分之一
+Top Right Quarter	右上四分之一
+Translate	翻译
+Travel & Places	旅行与地点
+Try “12 km to mi”	试试“12 km to mi”
+Try “timer 15m” in the launcher	在启动器中输入“timer 15m”
+Type	种类
+Type a file name	输入文件名
+Type a value…	输入值…
+Unsaved work will be lost.	未保存的更改将丢失。
+Updated {age}	{age}更新
+Use MCP tools in Quick AI	在 Quick AI 中使用 MCP 工具
+Violet	紫色
+Volume from 0 to 100	音量范围为 0 到 100
+WEEKLY	每周
+Waiting for the application to close	正在等待应用关闭
+Welcome to Tinycast	欢迎使用 Tinycast
+Window Layouts	窗口布局
+Window Management	窗口管理
+Window closed	窗口已关闭
+Window management	窗口管理
+Window mode	窗口模式
+Windows Settings	Windows 设置
+Windows denied this power action.	Windows 拒绝了此电源操作。
+Windows update feed	Windows 更新源
+You	你
+You’re ready	一切就绪
+about	关于
+actions	操作
+agenda	日程
+ai	AI
+appearance	外观
+argument	参数
+arguments	参数
+backup	备份
+calculator	计算器
+calculator history	计算器历史记录
+calendar	日历
+chat	聊天
+clear	清除
+clipboard	剪贴板
+clipboard history	剪贴板历史记录
+color	颜色
+columns	列
+command	命令
+commands	命令
+compact	紧凑
+content	内容
+conversations	对话
+copy	拷贝
+copy link	拷贝链接
+currency	货币
+dark	深色
+date	日期
+default	默认
+description	描述
+dictation	听写
+dictionary	词典
+display	显示器
+emoji	表情符号
+emoji skin tone	表情符号肤色
+export	导出
+extensions	扩展
+file	文件
+files	文件
+folder	文件夹
+grid	网格
+hex	十六进制
+hidden	已隐藏
+input	输入
+language	语言
+later	稍后
+launcher	启动器
+less than a minute ago	不到一分钟前
+light	浅色
+link	链接
+lock screen	锁定屏幕
+log out	退出登录
+math	数学
+max	最大
+memory	内存
+message	信息
+messages	信息
+model	模型
+move left	左移
+name	名称
+network	网络
+next	下一步
+notes	笔记
+now	现在
+offset	偏移
+open	打开
+options	选项
+paste	粘贴
+play	播放
+preferences	偏好设置
+preview	预览
+provider	提供商
+quicklink	快速链接
+quicklinks	快速链接
+refresh	刷新
+required	必填
+restart	重新启动
+rewrite	改写
+search	搜索
+search files	搜索文件
+servers	服务器
+settings	设置
+shortcuts	快捷键
+show desktop	显示桌面
+sign out	退出登录
+size	大小
+sleep	睡眠
+snippet	文本片段
+snippets	文本片段
+source	来源
+start	开始
+stop	停止
+summarize	总结
+support	支持
+system	系统
+text	文本
+time	时间
+title	标题
+today	今天
+translate	翻译
+type	种类
+uninstall	卸载
+unknown	未知
+value	值
+version	版本
+widgets	小组件
+window management	窗口管理
+window mode	窗口模式
+words	单词数
+yesterday	昨天

@@ -1,0 +1,513 @@
+ item	 件
+ items	 件
+% used	% 使用中
+AI Chat History	AIチャット履歴
+AI Chat Sessions	AIチャットセッション
+API key	APIキー
+About Tinycast	Tinycastについて
+Accent color	アクセント カラー
+Accessibility	アクセシビリティ
+Actions	アクション
+Activity	アクティビティ
+Add	追加
+Add HTTP Server	HTTP サーバーを追加
+Add Local Server	ローカルサーバーを追加
+Agenda	予定
+All Types	すべての種類
+All windows of this process will close. Unsaved work will be lost.	このプロセスのすべてのウインドウが閉じます。未保存の変更は失われます。
+Almost Maximize	ほぼ最大化
+Always allow	常に許可
+Amber	アンバー
+Animals & Nature	動物と自然
+Appearance	外観モード
+Application	アプリケーション
+Application changed or Windows denied access.	アプリが変更されたか、Windows がアクセスを拒否しました。
+Applications	アプリケーション
+Apply Layout	配置を適用
+Argument	検索語
+Ask Quick AI…	Quick AI に質問…
+Ask a question to start a conversation.	質問を入力して会話を始めましょう。
+Assigned shortcuts	割り当て済みショートカット
+Assistant	アシスタント
+Auto-join meetings	会議に自動参加
+Automatic updates	自動更新
+Back	戻る
+Background Processes	バックグラウンドプロセス
+Background process	バックグラウンドプロセス
+Background transparency	背景の透明度
+Backspace to clear	Backspace で消去
+Battery	バッテリー
+Blue	ブルー
+Bottom Half	下半分
+Bottom Left Quarter	左下4分の1
+Bottom Right Quarter	右下4分の1
+CANCELLED	キャンセルしました
+Cached	キャッシュ
+Calculator	計算機
+Calculator History	計算機の履歴
+Calendar	カレンダー
+Calendar file (.ics)	カレンダーファイル (.ics)
+Calendar subscription	カレンダー購読
+Cancel	キャンセル
+Cancel Timer	タイマーをキャンセル
+Cancel timer?	タイマーをキャンセルしますか？
+Capture Window Layout	ウインドウレイアウトをキャプチャ
+Center	中央
+Center Half	中央の半分
+Center Third	中央3分の1
+Center Two Thirds	中央3分の2
+Change	変更
+Chat	チャット
+Chat History	チャット履歴
+Check for Updates	アップデートを確認
+Checking…	確認中…
+Choose	選択
+Choose a shortcut	ショートカットを選択
+Clean Up Whitespace and Paste	空白を整理して貼り付け
+Clear	クリア
+Clear Recent Searches	最近の検索を消去
+Clipboard	クリップボード
+Clipboard Entry	クリップボード項目
+Clipboard History	クリップボード履歴
+Clipboard history	クリップボード履歴
+Clipboard history is empty	クリップボード履歴は空です
+Clipboard history paused for this session	このセッションではクリップボード履歴を一時停止中です
+Clipboard is busy	クリップボードは使用中です
+Close Preview	プレビューを閉じる
+Close all matching windows? Save your work first.	該当するウィンドウをすべて閉じますか？先に作業を保存してください。
+Cloud Sync	クラウド同期
+Command	コマンド
+Commands	コマンド
+Compact	コンパクト
+Confirm	確認
+Confirm action	操作を確認
+Connecting…	接続中…
+Continue	続ける
+Copy Deeplink	ディープリンクをコピー
+Copy Definition	定義をコピー
+Copy Link	リンクをコピー
+Copy Path	パスをコピー
+Copy Result	結果をコピー
+Copy to Clipboard	クリップボードにコピー
+Could not close application	アプリを終了できませんでした
+Could not open application	アプリを開けませんでした
+Could not save timer	タイマーを保存できませんでした
+Create Custom Command	カスタムコマンドを作成
+Create Event	イベントを作成
+Create Note	メモを作成
+Create Quick Action	クイックアクションを作成
+Create Quicklink	クイックリンクを作成
+Create Room	ルームを作成
+Create Snippet	スニペットを作成
+Custom Command	カスタムコマンド
+Custom Commands	カスタムコマンド
+Custom shell commands	カスタムコマンド
+DESCRIPTION	説明
+Dark	ダーク
+Date	日付
+Date & Time	日付と時刻
+Default	デフォルト
+Define Word	単語の定義を調べる
+Delete	削除
+Details	詳細
+Dictionary	辞書
+Display	ディスプレイ
+EDIT	編集
+Edit	編集
+Edit Entry	項目を編集
+Emoji & Symbols	絵文字と記号
+Emoji skin tone	絵文字の肌の色
+Enable extensions	拡張機能を有効にする
+Ends at	終了時刻
+English	英語形式
+Enter Room	ルームに入る
+Enter a number from 0 to 100	0～100 の数値を入力してください
+Enter an English word	英単語を入力
+Expanded	拡大
+Export Quicklinks	クイックリンクを書き出す
+Extensions	拡張機能
+Extract Links and Paste	リンクを抽出して貼り付け
+Fallbacks	検索アクション
+Favorites	よく使う項目
+Features	機能
+File	ファイル
+File Search	ファイル検索
+Files	ファイル
+Files & Folders	ファイルとフォルダ
+Find a widget…	ウィジェットを検索…
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.	検索バーからアプリの検索、コマンドの実行、計算ができます。
+Find hidden items…	非表示項目を検索…
+First Third	最初の3分の1
+First Three Fourths	最初の4分の3
+First Two Thirds	最初の3分の2
+Fix Grammar	文法を修正
+Flags	旗
+Focus	フォーカス
+Food & Drink	食べ物と飲み物
+Force Quit	強制終了
+Force Quit Applications	アプリを強制終了
+Frequently Used	よく使う項目
+General	一般
+Get Started	はじめる
+Hex	16進数
+Hibernate	休止状態
+Hibernate is unavailable. Check Windows power settings.	休止状態を利用できません。電源設定を確認してください。
+Hide from Search	検索から非表示
+History	履歴
+Image	画像
+Images	画像
+Import Quicklinks	クイックリンクを読み込む
+Installed	インストール済み
+Interface size	インターフェイスのサイズ
+Join Meeting	会議に参加
+Join Next Meeting	次のミーティングに参加
+Join before start	開始前に参加
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.	コピーしたテキスト、ファイル、画像の履歴を保存します。機密情報が含まれる場合があります。履歴はこの PC に暗号化せず保存されます。
+Keyboard	キーボード
+Language	言語
+Last Third	最後の3分の1
+Last Three Fourths	最後の4分の3
+Last Two Thirds	最後の3分の2
+Launch at sign-in	サインイン時に起動
+Launcher	ランチャー
+Left Half	左半分
+Light	ライト
+Loading preview…	プレビューを読み込み中…
+Lock Screen	画面をロック
+Look up a word…	単語を調べる…
+Looking up…	検索中…
+MCP Servers	MCPサーバ
+Make Larger	大きくする
+Make Smaller	小さくする
+Manage Widgets	ウィジェットを管理
+Maximize	最大化
+Maximize Height	高さを最大化
+Maximize Width	幅を最大化
+Meeting	ミーティング
+Meeting Details	会議の詳細
+Memory Usage	メモリ使用量
+Mint	ミント
+Model	モデル
+Move Down	下へ移動
+Move Favorite Down	よく使う項目を下へ移動
+Move Favorite Up	よく使う項目を上へ移動
+Move Left	左へ移動
+Move Right	右へ移動
+Move Up	上へ移動
+Move to Bottom Edge	下端へ移動
+Move to Left Edge	左端へ移動
+Move to Next Display	次のディスプレイへ移動
+Move to Previous Display	前のディスプレイへ移動
+Move to Right Edge	右端へ移動
+Move to Top Edge	上端へ移動
+Move to Trash	ゴミ箱に入れる
+My Schedule	自分の予定
+New Window	新規ウィンドウ
+Next	次へ
+Next Track	次のトラック
+No applications to quit	終了できるアプリがありません
+No items yet	項目はまだありません
+No links found	リンクが見つかりません
+No matching actions	一致するアクションはありません
+No results	結果なし
+No standard menu in this window	このウインドウには標準メニューがありません
+No text to paste	貼り付けるテキストがありません
+Not Responding	応答なし
+Note title	メモのタイトル
+Notes	メモ
+Objects	物
+Off	オフ
+OneDrive or synced folder	OneDrive または同期フォルダ
+Open	開く
+Open Application	アプリを開く
+Open Camera	カメラを開く
+Open Extensions Folder	拡張機能フォルダを開く
+Open File	ファイルを開く
+Open Folder	フォルダを開く
+Open Note	メモを開く
+Open Quicklink	クイックリンクを開く
+Open Setting	設定を開く
+Open Settings	設定を開く
+Open Widget	ウィジェットを開く
+Open in Browser	ブラウザで開く
+Opening animation	表示アニメーション
+Paste	ペースト
+Paste Emoji	絵文字をペースト
+Paste Sequentially	順番にペースト
+Paste as Lowercase	小文字で貼り付け
+Paste as Plain Text	プレーンテキストとしてペースト
+Paste as Title Case	単語の先頭を大文字で貼り付け
+Paste as Uppercase	大文字で貼り付け
+Pause	一時停止
+Paused	一時停止中
+Pinned	固定済み
+Play / Pause	再生 / 一時停止
+Preferences	環境設定
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.	Ctrl+K で結果の操作、Ctrl+, で設定を開きます。トレイアイコンからいつでも Tinycast を開けます。
+Press Ctrl+N to create one	Ctrl+N で新規作成
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.	このショートカットでいつでも Tinycast を開閉できます。後から設定で変更できます。
+Preview unavailable	プレビューできません
+Previous Search	前の検索
+Previous Track	前のトラック
+Quick AI	クイックAI
+Quick Actions	クイックアクション
+Quick Look	クイックルック
+Quicklinks	クイックリンク
+Quit Application	アプリケーションを終了
+Quit Tinycast	Tinycastを終了
+Read classic Outlook calendar	従来版 Outlook の予定を読み取る
+Reasonable Size	適度なサイズ
+Refresh Exchange Rates	為替レートを更新
+Refresh List	リストを更新
+Reload Extensions	拡張機能を再読み込み
+Remember recent searches	最近の検索を記憶
+Remove	削除
+Reset	リセット
+Restart	再起動
+Restart Application	アプリケーションを再起動
+Restart cancelled	再起動をキャンセルしました
+Restart this PC?	この PC を再起動しますか？
+Restore Note	メモを復元
+Restore Window	ウインドウを復元
+Results	結果
+Rewrite	書き換え
+Right Half	右半分
+Rooms	ルーム
+Rose	ローズ
+Run Action	アクションを実行
+Run Command	コマンドを実行
+Run Shell Command	シェルコマンドを実行
+Run as Administrator	管理者として実行
+Running Applications	実行中のアプリ
+STATUS	ステータス
+Save as Snippet	スニペットとして保存
+Save your work first. Press Ctrl+Enter to confirm.	作業を保存し、Ctrl+Enter で確定します。
+Search	検索
+Search Custom Commands	カスタムコマンドを検索
+Search Files	ファイルを検索
+Search MCP servers…	MCP サーバーを検索…
+Search Menu Bar Items	メニューバー項目を検索
+Search Notes	メモを検索
+Search Quicklinks	クイックリンクを検索
+Search Settings	設定を検索
+Search Snippets	スニペットを検索
+Search actions…	アクションを検索…
+Search assigned shortcuts…	ショートカットを検索…
+Search calculator history…	計算履歴を検索…
+Search clipboard history…	クリップボード履歴を検索…
+Search conversations…	チャットを検索…
+Search custom commands…	カスタムコマンドを検索…
+Search deleted notes…	削除したメモを検索…
+Search emoji and symbols…	絵文字と記号を検索…
+Search events…	予定を検索…
+Search files and folders…	ファイルとフォルダを検索…
+Search for apps and commands…	Appとコマンドを検索…
+Search menu items…	メニューバー項目を検索…
+Search notes…	メモを検索…
+Search quicklinks…	クイックリンクを検索…
+Search running applications…	実行中のアプリを検索…
+Search settings…	検索設定
+Search snippets…	スニペットを検索…
+Search the Web	Web を検索
+Search timers…	タイマーを検索…
+Searching…	検索中…
+Select Application	アプリを選択
+Send	送信
+Set Alias	エイリアスを設定
+Set Volume	ボリュームを設定
+Set Volume to 0%	ボリュームを0%に設定
+Set Volume to 100%	ボリュームを100%に設定
+Set Volume to 25%	ボリュームを25%に設定
+Set Volume to 50%	ボリュームを50%に設定
+Set Volume to 75%	ボリュームを75%に設定
+Set Volume…	ボリュームを設定…
+Set shortcut	キーを設定
+Settings	設定
+Shortcut	ショートカット
+Show Desktop	デスクトップを表示
+Show Notes	メモを表示
+Show Screen Saver	スクリーンセーバを表示
+Show in File Explorer	エクスプローラーで表示
+Show in Search	検索結果に表示
+Show widgets	ウィジェット
+Shut Down	システム終了
+Shut down this PC?	この PC をシャットダウンしますか？
+Sign Out	サインアウト
+Sign out of Windows?	Windows からサインアウトしますか？
+Skip	スキップ
+Sleep	スリープ
+Sleep Displays	ディスプレイをオフにする
+Sleep is unavailable on this PC.	この PC ではスリープを利用できません。
+Smileys & People	スマイリーと人々
+Snippets	スニペット
+Space	スペース
+Start	開始
+Start Timer	タイマーを開始
+Stop Response	応答を停止
+Stopped	停止中
+Suggestions	候補
+Summarize	要約
+Support Tinycast	Tinycastをサポート
+Switch Window	ウインドウを切り替える
+Switch Windows	ウインドウを切り替える
+Switch Windows Backwards	ウインドウを逆順に切り替える
+Switch room or layout…	レイアウトを検索…
+Switch to Application	アプリに切り替え
+Switch windows…	開いているウインドウを検索…
+Symbols	記号
+Syncing…	同期中…
+System	システム
+System Action	システムアクション
+System Actions	システムアクション
+System Setting	システム設定の項目
+System Settings	システム設定
+System default	システムの既定値
+Test connection	接続をテスト
+Text	テキスト
+Thinking…	思考中…
+Timer	タイマー
+Timer started	タイマーを開始しました
+Timers	タイマー
+Time’s up	時間になりました
+Tinycast Settings	Tinycast設定
+Toggle Fullscreen	フルスクリーンを切り替える
+Toggle Microphone Mute	マイクの消音を切り替える
+Too many active timers	タイマーが多すぎます
+Tool call rounds	ツール呼び出し回数
+Top Half	上半分
+Top Left Quarter	左上4分の1
+Top Right Quarter	右上4分の1
+Translate	翻訳
+Travel & Places	旅行と場所
+Try “12 km to mi”	「12 km to mi」をお試しください
+Try “timer 15m” in the launcher	ランチャーで「timer 15m」を入力
+Type	種類
+Type a file name	ファイル名を入力
+Type a value…	値を入力…
+Unsaved work will be lost.	未保存の変更は失われます。
+Updated {age}	{age}更新
+Use MCP tools in Quick AI	Quick AI で MCP ツールを使用
+Violet	バイオレット
+Volume from 0 to 100	音量を 0～100 で指定
+WEEKLY	週間
+Waiting for the application to close	アプリの終了を待っています
+Welcome to Tinycast	Tinycastへようこそ
+Window Layouts	ウインドウレイアウト
+Window Management	ウインドウ管理
+Window closed	ウィンドウが閉じられました
+Window management	ウィンドウ管理
+Window mode	ウインドウモード
+Windows Settings	Windows 設定
+Windows denied this power action.	電源操作が Windows により拒否されました。
+Windows update feed	Windows 更新元
+You	あなた
+You’re ready	準備ができました
+about	情報
+actions	アクション
+agenda	予定
+ai	AI
+appearance	外観モード
+argument	引数
+arguments	引数
+backup	バックアップ
+calculator	計算機
+calculator history	計算機の履歴
+calendar	カレンダー
+chat	チャット
+clear	クリア
+clipboard	クリップボード
+clipboard history	クリップボード履歴
+color	カラー
+columns	列
+command	コマンド
+commands	コマンド
+compact	コンパクト
+content	コンテンツ
+conversations	会話
+copy	コピー
+copy link	リンクをコピー
+currency	通貨
+dark	ダーク
+date	日付
+default	デフォルト
+description	説明
+dictation	音声入力
+dictionary	辞書
+display	ディスプレイ
+emoji	絵文字
+emoji skin tone	絵文字の肌の色
+export	書き出す
+extensions	拡張機能
+file	ファイル
+files	ファイル
+folder	フォルダ
+grid	グリッド
+hex	16進数
+hidden	非表示
+input	入力
+language	言語
+later	あとで
+launcher	ランチャー
+less than a minute ago	たった今
+light	ライト
+link	リンク
+lock screen	画面をロック
+log out	ログアウト
+math	数学
+max	最大
+memory	メモリ
+message	メッセージ
+messages	メッセージ
+model	モデル
+move left	左へ移動
+name	名前
+network	ネットワーク
+next	次へ
+notes	メモ
+now	今すぐ
+offset	オフセット
+open	開く
+options	オプション
+paste	ペースト
+play	再生
+preferences	環境設定
+preview	プレビュー
+provider	プロバイダ
+quicklink	クイックリンク
+quicklinks	クイックリンク
+refresh	更新
+required	必須
+restart	再起動
+rewrite	書き換え
+search	検索
+search files	ファイルを検索
+servers	サーバ
+settings	設定
+shortcuts	ショートカット
+show desktop	デスクトップを表示
+sign out	サインアウト
+size	サイズ
+sleep	スリープ
+snippet	スニペット
+snippets	スニペット
+source	ソース
+start	開始
+stop	停止
+summarize	要約
+support	サポート
+system	システム
+text	テキスト
+time	時刻
+title	タイトル
+today	今日
+translate	翻訳
+type	種類
+uninstall	アンインストール
+unknown	不明
+value	値
+version	バージョン
+widgets	ウィジェット
+window management	ウインドウ管理
+window mode	ウインドウモード
+words	単語数
+yesterday	昨日

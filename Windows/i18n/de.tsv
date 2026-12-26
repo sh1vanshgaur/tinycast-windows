@@ -1,0 +1,502 @@
+ item	 Eintrag
+ items	 Einträge
+% used	% belegt
+AI Chat History	KI-Chatverlauf
+AI Chat Sessions	KI-Chats
+API key	API-Schlüssel
+About Tinycast	Über Tinycast
+Accent color	Akzentfarbe
+Accessibility	Bedienungshilfen
+Actions	Aktionen
+Activity	Aktivität
+Add	Hinzufügen
+Add HTTP Server	HTTP-Server hinzufügen
+Add Local Server	Lokalen Server hinzufügen
+Agenda	Termine
+All Types	Alle Typen
+All windows of this process will close. Unsaved work will be lost.	Alle Fenster dieses Prozesses werden geschlossen. Ungespeicherte Änderungen gehen verloren.
+Almost Maximize	Fast maximieren
+Always allow	Immer erlauben
+Amber	Bernstein
+Animals & Nature	Tiere & Natur
+Appearance	Erscheinungsbild
+Application	App
+Application changed or Windows denied access.	Die App hat sich geändert oder Windows hat den Zugriff verweigert.
+Applications	Apps
+Apply Layout	Layout anwenden
+Argument	Suchbegriff
+Ask Quick AI…	Quick AI fragen…
+Ask a question to start a conversation.	Stelle eine Frage, um ein Gespräch zu beginnen.
+Assigned shortcuts	Zugewiesene Tastenkürzel
+Assistant	Assistent
+Auto-join meetings	Automatisch an Besprechungen teilnehmen
+Automatic updates	Automatische Updates
+Back	Zurück
+Background Processes	Hintergrundprozesse
+Background process	Hintergrundprozess
+Background transparency	Hintergrundtransparenz
+Backspace to clear	Mit Rücktaste löschen
+Battery	Akku
+Blue	Blau
+Bottom Half	Untere Hälfte
+Bottom Left Quarter	Unteres linkes Viertel
+Bottom Right Quarter	Unteres rechtes Viertel
+CANCELLED	Abgebrochen
+Cached	Gespeichert
+Calculator	Rechner
+Calculator History	Rechnerverlauf
+Calendar	Kalender
+Calendar file (.ics)	Kalenderdatei (.ics)
+Calendar subscription	Kalenderabonnement
+Cancel	Abbrechen
+Cancel Timer	Timer abbrechen
+Cancel timer?	Timer abbrechen?
+Capture Window Layout	Fensterlayout erfassen
+Center	Mitte
+Center Half	Mittlere Hälfte
+Center Third	Mittleres Drittel
+Center Two Thirds	Mittlere zwei Drittel
+Change	Ändern
+Chat History	Chatverlauf
+Check for Updates	Nach Updates suchen
+Checking…	Wird geprüft …
+Choose	Auswählen
+Choose a shortcut	Tastenkürzel auswählen
+Clean Up Whitespace and Paste	Leerraum bereinigen und einfügen
+Clear	Löschen
+Clear Recent Searches	Letzte Suchen löschen
+Clipboard	Zwischenablage
+Clipboard Entry	Zwischenablageeintrag
+Clipboard History	Zwischenablageverlauf
+Clipboard history	Zwischenablageverlauf
+Clipboard history is empty	Zwischenablageverlauf ist leer
+Clipboard history paused for this session	Zwischenablageverlauf für diese Sitzung pausiert
+Clipboard is busy	Zwischenablage ist belegt
+Close Preview	Vorschau schließen
+Close all matching windows? Save your work first.	Alle zugehörigen Fenster schließen? Speichere zuerst deine Arbeit.
+Cloud Sync	Cloud-Synchronisierung
+Command	Befehl
+Commands	Befehle
+Compact	Kompakt
+Confirm	Bestätigen
+Confirm action	Aktion bestätigen
+Connecting…	Verbindung wird hergestellt …
+Continue	Fortfahren
+Copy Deeplink	Deeplink kopieren
+Copy Definition	Definition kopieren
+Copy Link	Link kopieren
+Copy Path	Pfad kopieren
+Copy Result	Ergebnis kopieren
+Copy to Clipboard	In die Zwischenablage kopieren
+Could not close application	App konnte nicht geschlossen werden
+Could not open application	App konnte nicht geöffnet werden
+Could not save timer	Timer konnte nicht gespeichert werden
+Create Custom Command	Eigenen Befehl erstellen
+Create Event	Termin erstellen
+Create Note	Notiz erstellen
+Create Quick Action	Schnellaktion erstellen
+Create Quicklink	Quicklink erstellen
+Create Room	Raum erstellen
+Create Snippet	Textbaustein erstellen
+Custom Command	Eigener Befehl
+Custom Commands	Eigene Befehle
+Custom shell commands	Eigene Befehle
+DESCRIPTION	Beschreibung
+Dark	Dunkel
+Date	Datum
+Date & Time	Datum & Uhrzeit
+Default	Standard
+Define Word	Wort definieren
+Delete	Löschen
+Dictionary	Wörterbuch
+EDIT	Bearbeiten
+Edit	Bearbeiten
+Edit Entry	Eintrag bearbeiten
+Emoji & Symbols	Emoji & Symbole
+Emoji skin tone	Emoji-Hautfarbe
+Enable extensions	Erweiterungen aktivieren
+Ends at	Endet um
+English	Englisch
+Enter Room	Raum betreten
+Enter a number from 0 to 100	Zahl von 0 bis 100 eingeben
+Enter an English word	Englisches Wort eingeben
+Expanded	Erweitert
+Export Quicklinks	Quicklinks exportieren
+Extensions	Erweiterungen
+Extract Links and Paste	Links extrahieren und einfügen
+Fallbacks	Suchaktionen
+Favorites	Favoriten
+Features	Funktionen
+File	Datei
+File Search	Dateisuche
+Files	Dateien
+Files & Folders	Dateien und Ordner
+Find a widget…	Widget suchen…
+Find apps, run commands and turn quick calculations into answers. Everything starts in the search bar.	Finde Apps, führe Befehle aus und löse Rechenaufgaben direkt im Suchfeld.
+Find hidden items…	Ausgeblendete Einträge suchen…
+First Third	Erstes Drittel
+First Three Fourths	Erste drei Viertel
+First Two Thirds	Erste zwei Drittel
+Fix Grammar	Grammatik korrigieren
+Flags	Flaggen
+Focus	Fokus
+Food & Drink	Essen & Trinken
+Force Quit	Beenden erzwingen
+Force Quit Applications	Beenden von Apps erzwingen
+Frequently Used	Häufig verwendet
+General	Allgemein
+Get Started	Los geht’s
+Hibernate	Ruhezustand
+Hibernate is unavailable. Check Windows power settings.	Ruhezustand nicht verfügbar. Energieeinstellungen prüfen.
+Hide from Search	In der Suche ausblenden
+History	Verlauf
+Image	Bild
+Images	Bilder
+Import Quicklinks	Quicklinks importieren
+Installed	Installiert
+Interface size	Größe der Benutzeroberfläche
+Join Meeting	Beitreten
+Join Next Meeting	Nächstem Meeting beitreten
+Join before start	Vor Beginn beitreten
+Keep a local history of copied text, files and images. Your history can include sensitive information and is stored unencrypted on this PC.	Kopierte Texte, Dateien und Bilder lokal speichern. Der Verlauf kann sensible Daten enthalten und wird auf diesem PC unverschlüsselt gespeichert.
+Keyboard	Tastatur
+Language	Sprache
+Last Third	Letztes Drittel
+Last Three Fourths	Letzte drei Viertel
+Last Two Thirds	Letzte zwei Drittel
+Launch at sign-in	Bei Anmeldung starten
+Left Half	Linke Hälfte
+Light	Hell
+Loading preview…	Vorschau wird geladen…
+Lock Screen	Bildschirm sperren
+Look up a word…	Wort nachschlagen…
+Looking up…	Wird nachgeschlagen…
+MCP Servers	MCP-Server
+Make Larger	Größer machen
+Make Smaller	Kleiner machen
+Manage Widgets	Widgets verwalten
+Maximize	Maximieren
+Maximize Height	Höhe maximieren
+Maximize Width	Breite maximieren
+Meeting Details	Besprechungsdetails
+Memory Usage	Speicherbelegung
+Mint	Mintgrün
+Model	Modell
+Move Down	Nach unten bewegen
+Move Favorite Down	Favorit nach unten bewegen
+Move Favorite Up	Favorit nach oben bewegen
+Move Left	Nach links bewegen
+Move Right	Nach rechts bewegen
+Move Up	Nach oben bewegen
+Move to Bottom Edge	An den unteren Rand bewegen
+Move to Left Edge	An den linken Rand bewegen
+Move to Next Display	Auf nächstes Display bewegen
+Move to Previous Display	Auf vorheriges Display bewegen
+Move to Right Edge	An den rechten Rand bewegen
+Move to Top Edge	An den oberen Rand bewegen
+Move to Trash	In den Papierkorb legen
+My Schedule	Mein Zeitplan
+New Window	Neues Fenster
+Next	Weiter
+Next Track	Nächster Titel
+No applications to quit	Keine Apps zum Beenden
+No items yet	Noch keine Einträge
+No links found	Keine Links gefunden
+No matching actions	Keine passenden Aktionen
+No results	Keine Ergebnisse
+No standard menu in this window	Kein Standardmenü in diesem Fenster
+No text to paste	Kein Text zum Einfügen
+Not Responding	Keine Rückmeldung
+Note title	Notiztitel
+Notes	Notizen
+Objects	Objekte
+Off	Aus
+OneDrive or synced folder	OneDrive oder synchronisierter Ordner
+Open	Öffnen
+Open Application	App öffnen
+Open Camera	Kamera öffnen
+Open Extensions Folder	Erweiterungsordner öffnen
+Open File	Datei öffnen
+Open Folder	Ordner öffnen
+Open Note	Notiz öffnen
+Open Quicklink	Quicklink öffnen
+Open Setting	Einstellung öffnen
+Open Settings	Einstellungen öffnen
+Open Widget	Widget öffnen
+Open in Browser	Im Browser öffnen
+Opening animation	Öffnungsanimation
+Paste	Einsetzen
+Paste Emoji	Emoji einfügen
+Paste Sequentially	Nacheinander einsetzen
+Paste as Lowercase	In Kleinbuchstaben einfügen
+Paste as Plain Text	Als reinen Text einsetzen
+Paste as Title Case	Mit großen Anfangsbuchstaben einfügen
+Paste as Uppercase	In Großbuchstaben einfügen
+Paused	Pausiert
+Pinned	Angeheftet
+Play / Pause	Wiedergabe / Pause
+Preferences	Einstellungen
+Press Ctrl+K for actions on a result, or Ctrl+, to open Settings. The tray icon brings Tinycast back whenever you need it.	Ctrl+K zeigt Aktionen an, Ctrl+, öffnet die Einstellungen. Über das Symbol im Infobereich öffnest du Tinycast jederzeit.
+Press Ctrl+N to create one	Mit Ctrl+N einen Eintrag erstellen
+Press this shortcut anywhere to open or dismiss Tinycast. You can change it later in Settings.	Mit diesem Kürzel öffnest und schließt du Tinycast überall. Du kannst es später in den Einstellungen ändern.
+Preview unavailable	Vorschau nicht verfügbar
+Previous Search	Vorherige Suche
+Previous Track	Vorheriger Titel
+Quick Actions	Schnellaktionen
+Quick Look	Schnellansicht
+Quit Application	App beenden
+Quit Tinycast	Tinycast beenden
+Read classic Outlook calendar	Klassischen Outlook-Kalender lesen
+Reasonable Size	Angemessene Größe
+Refresh Exchange Rates	Wechselkurse aktualisieren
+Refresh List	Liste aktualisieren
+Reload Extensions	Erweiterungen neu laden
+Remember recent searches	Letzte Suchen merken
+Remove	Entfernen
+Reset	Zurücksetzen
+Restart	Neustart
+Restart Application	App neu starten
+Restart cancelled	Neustart abgebrochen
+Restart this PC?	Diesen PC neu starten?
+Restore Note	Notiz wiederherstellen
+Restore Window	Fenster wiederherstellen
+Results	Ergebnisse
+Rewrite	Umschreiben
+Right Half	Rechte Hälfte
+Rooms	Räume
+Rose	Rosa
+Run Action	Aktion ausführen
+Run Command	Befehl ausführen
+Run Shell Command	Shell-Befehl ausführen
+Run as Administrator	Als Administrator ausführen
+Running Applications	Laufende Apps
+STATUS	Status
+Save as Snippet	Als Textbaustein speichern
+Save your work first. Press Ctrl+Enter to confirm.	Speichern Sie Ihre Arbeit. Mit Ctrl+Enter bestätigen.
+Search	Suchen
+Search Custom Commands	Eigene Befehle durchsuchen
+Search Files	Dateien durchsuchen
+Search MCP servers…	MCP-Server suchen…
+Search Menu Bar Items	Menüleistenobjekte durchsuchen
+Search Notes	Notizen durchsuchen
+Search Quicklinks	Quicklinks durchsuchen
+Search Settings	Einstellungen durchsuchen
+Search Snippets	Textbausteine durchsuchen
+Search actions…	Nach Aktionen suchen …
+Search assigned shortcuts…	Kurzbefehle durchsuchen …
+Search calculator history…	Rechenverlauf durchsuchen…
+Search clipboard history…	Zwischenablage durchsuchen…
+Search conversations…	Chats durchsuchen …
+Search custom commands…	Eigene Befehle durchsuchen …
+Search deleted notes…	Gelöschte Notizen durchsuchen…
+Search emoji and symbols…	Emoji und Symbole durchsuchen …
+Search events…	Deinen Zeitplan durchsuchen …
+Search files and folders…	Dateien und Ordner durchsuchen …
+Search for apps and commands…	Nach Apps und Befehlen suchen …
+Search menu items…	Menüleistenobjekte durchsuchen …
+Search notes…	Notizen durchsuchen …
+Search quicklinks…	Quicklinks durchsuchen …
+Search running applications…	Laufende Apps durchsuchen…
+Search settings…	Einstellungen durchsuchen
+Search snippets…	Textbausteine durchsuchen …
+Search the Web	Im Web suchen
+Search timers…	Timer suchen…
+Searching…	Suche läuft…
+Select Application	App auswählen
+Send	Senden
+Set Alias	Alias festlegen
+Set Volume	Lautstärke festlegen
+Set Volume to 0%	Lautstärke auf 0 % setzen
+Set Volume to 100%	Lautstärke auf 100 % setzen
+Set Volume to 25%	Lautstärke auf 25 % setzen
+Set Volume to 50%	Lautstärke auf 50 % setzen
+Set Volume to 75%	Lautstärke auf 75 % setzen
+Set Volume…	Lautstärke festlegen …
+Set shortcut	Festlegen
+Settings	Einstellungen
+Shortcut	Kurzbefehl
+Show Desktop	Schreibtisch anzeigen
+Show Notes	Notizen einblenden
+Show Screen Saver	Bildschirmschoner anzeigen
+Show in File Explorer	Im Explorer anzeigen
+Show in Search	In Suche anzeigen
+Show widgets	Widgets
+Shut Down	Ausschalten
+Shut down this PC?	Diesen PC herunterfahren?
+Sign Out	Abmelden
+Sign out of Windows?	Von Windows abmelden?
+Skip	Überspringen
+Sleep	Energie sparen
+Sleep Displays	Bildschirme ausschalten
+Sleep is unavailable on this PC.	Energiesparmodus nicht verfügbar.
+Smileys & People	Smileys & Personen
+Snippets	Textbausteine
+Space	Leertaste
+Start	Beginn
+Start Timer	Timer starten
+Stop Response	Antwort stoppen
+Stopped	Gestoppt
+Suggestions	Vorschläge
+Summarize	Zusammenfassen
+Support Tinycast	Tinycast unterstützen
+Switch Window	Fenster wechseln
+Switch Windows	Fenster wechseln
+Switch Windows Backwards	Fenster rückwärts wechseln
+Switch room or layout…	Layouts durchsuchen …
+Switch to Application	Zur App wechseln
+Switch windows…	Geöffnete Fenster durchsuchen …
+Symbols	Symbole
+Syncing…	Synchronisieren …
+System Action	Systemaktion
+System Actions	Systemaktionen
+System Setting	Systemeinstellung
+System Settings	Systemeinstellungen
+System default	Systemstandard
+Test connection	Verbindung testen
+Thinking…	Denkt nach…
+Timer	Timer
+Timer started	Timer gestartet
+Timers	Timer
+Time’s up	Zeit abgelaufen
+Tinycast Settings	Tinycast-Einstellungen
+Toggle Fullscreen	Vollbild umschalten
+Toggle Microphone Mute	Mikrofonstummschaltung umschalten
+Too many active timers	Zu viele aktive Timer
+Tool call rounds	Werkzeugrunden
+Top Half	Obere Hälfte
+Top Left Quarter	Viertel oben links
+Top Right Quarter	Viertel oben rechts
+Translate	Übersetzen
+Travel & Places	Reisen & Orte
+Try “12 km to mi”	Probiere „12 km to mi“
+Try “timer 15m” in the launcher	Gib „timer 15m“ im Launcher ein
+Type	Art
+Type a file name	Dateinamen eingeben
+Type a value…	Wert eingeben…
+Unsaved work will be lost.	Ungespeicherte Änderungen gehen verloren.
+Updated {age}	Aktualisiert {age}
+Use MCP tools in Quick AI	MCP-Tools in Quick AI verwenden
+Violet	Violett
+Volume from 0 to 100	Lautstärke von 0 bis 100
+WEEKLY	Wöchentlich
+Waiting for the application to close	Warten auf das Schließen der App
+Welcome to Tinycast	Willkommen bei Tinycast
+Window Layouts	Fensterlayouts
+Window Management	Fensterverwaltung
+Window closed	Fenster geschlossen
+Window management	Fensterverwaltung
+Window mode	Fenstermodus
+Windows Settings	Windows-Einstellungen
+Windows denied this power action.	Windows hat diese Energieaktion verweigert.
+Windows update feed	Windows-Updatequelle
+You	Du
+You’re ready	Alles bereit
+about	Info
+actions	Aktionen
+agenda	Termine
+ai	KI
+appearance	Erscheinungsbild
+argument	Argument
+arguments	Argumente
+backup	Backup
+calculator	Rechner
+calculator history	Rechnerverlauf
+calendar	Kalender
+chat	Chat
+clear	Löschen
+clipboard	Zwischenablage
+clipboard history	Zwischenablageverlauf
+color	Farbe
+columns	Spalten
+command	Befehl
+commands	Befehle
+compact	Kompakt
+content	Inhalte
+conversations	Unterhaltungen
+copy	Kopieren
+copy link	Link kopieren
+currency	Währung
+dark	Dunkel
+date	Datum
+default	Standard
+description	Beschreibung
+dictation	Diktat
+dictionary	Wörterbuch
+display	Display
+emoji	Emoji
+emoji skin tone	Emoji-Hautfarbe
+export	Exportieren
+extensions	Erweiterungen
+file	Datei
+files	Dateien
+folder	Ordner
+grid	Raster
+hex	Hex
+hidden	Ausgeblendet
+input	Eingabe
+language	Sprache
+later	Später
+launcher	Launcher
+less than a minute ago	vor weniger als einer Minute
+light	Hell
+link	Link
+lock screen	Bildschirm sperren
+log out	Abmelden
+math	Mathematik
+max	Max.
+memory	Speicher
+message	Nachricht
+messages	Nachrichten
+model	Modell
+move left	Nach links bewegen
+name	Name
+network	Netzwerk
+next	Weiter
+notes	Notizen
+now	Jetzt
+offset	Versatz
+open	Öffnen
+options	Optionen
+paste	Einsetzen
+play	Wiedergeben
+preferences	Einstellungen
+preview	Vorschau
+provider	Anbieter
+quicklink	Quicklink
+quicklinks	Quicklinks
+refresh	Aktualisieren
+required	Erforderlich
+restart	Neustart
+rewrite	Umschreiben
+search	Suchen
+search files	Dateien durchsuchen
+servers	Server
+settings	Einstellungen
+shortcuts	Kurzbefehle
+show desktop	Schreibtisch anzeigen
+sign out	Abmelden
+size	Größe
+sleep	Ruhezustand
+snippet	Textbaustein
+snippets	Textbausteine
+source	Quelle
+start	Beginn
+stop	Stoppen
+summarize	Zusammenfassen
+support	Unterstützung
+system	System
+text	Text
+time	Uhrzeit
+title	Titel
+today	Heute
+translate	Übersetzen
+type	Art
+uninstall	Deinstallieren
+unknown	unbekannt
+value	Wert
+version	Version
+widgets	Widgets
+window management	Fensterverwaltung
+window mode	Fenstermodus
+words	Wörter
+yesterday	Gestern
